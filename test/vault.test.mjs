@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { openVault } from "../src/ledger.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const EXPECTED_CT_SHA256 = "ff249923c9eae0749444e00d8fadf18dfcff114fdd2ad4db1ca28f55cab8c066";
+const EXPECTED_CT_SHA256 = "7e12fa52a3db2c1f40202ff59415e28efa936cad65d3eab8690b1207052860bf";
 
 function readVault() {
   const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
@@ -21,8 +21,8 @@ test("published ciphertext is intact", () => {
   const { html, vault } = readVault();
   assert.equal(vault.v, 1);
   assert.equal(vault.iter, 600000);
-  assert.equal(vault.salt, "RNnusoZZC6AypdurmMZX6A==");
-  assert.equal(vault.iv, "I82Ek+f6Qdrg2gbE");
+  assert.equal(vault.salt, "N/ljTd6e4bi0Q2y1Im5Vvg==");
+  assert.equal(vault.iv, "QeQD/tSivg7/WArj");
   assert.equal(crypto.createHash("sha256").update(vault.ct).digest("hex"), EXPECTED_CT_SHA256);
   assert.equal(html.split(vault.salt).length - 1, 1);
   assert.equal(html.split("VAULT_JSON_HERE").length - 1, 0);

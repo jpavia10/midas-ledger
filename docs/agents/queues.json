@@ -1,6 +1,6 @@
 {
  "about": "Homework for this pillar, one list per AI (Claude writes it; tools/kit/render.py in jpavia10/prometheus-hub turns it into docs/agents/QUEUE_{ai}.md and the Drive docs). Every task says exactly what to read, what to make, how many, where to save it, how Claude checks it and what makes it not done. A task is done only when the file passes the checks, never because it was sent.",
- "updated": "2026-11-20",
+ "updated": "2026-12-07",
  "pillar": "midas",
  "agents": [
   {
@@ -946,6 +946,158 @@
      "id": "MID-GEM-16",
      "title": "Midas: the full 2026 and 2027 federal and California rate tables, not just the headline limits",
      "due": "2026-12-28"
+    },
+    {
+     "state": "now",
+     "added": "2026-12-07",
+     "id": "MID-GEM-17",
+     "title": "Midas: 12 more rows for the library's rules tab: Regulation Z on promotional and deferred-interest balances, late fees and penalty rates, from the regulation text",
+     "due": "2026-12-14",
+     "why": "The rules tab (live 7 Dec, data/rules.json) has Reg Z 1026.53 on payment allocation; the rules on deferred interest (1026.55), penalty rate increases (1026.55(b)(4)) and late fees (1026.52(b)) are what a payoff plan runs into next.",
+     "unlocks": "Midas shows them as a seventh section of the rules tab once Claude and Muse have checked them.",
+     "inputs": [
+      "https://www.ecfr.gov/current/title-12/chapter-X/part-1026"
+     ],
+     "steps": [
+      "From the eCFR text of 12 CFR 1026 and its official interpretations (Supplement I): one row per rule a cardholder meets, in plain English, with the paragraph number and its own words."
+     ],
+     "deliver": {
+      "file": "midas_gemini_regz-rules_{YYYYMMDD-HHMM}.json",
+      "folder": "Prometheus Hub/Pillars/Midas Ledger/incoming (AI drop files)/ (https://drive.google.com/drive/folders/19qbU6WlR_6xCWIN8BoQFw4lCujSKzV7d)",
+      "shape": "JSON array, one object per row, exactly the fields below"
+     },
+     "count": 12,
+     "fields": [
+      {
+       "name": "n",
+       "type": "number",
+       "rule": "row"
+      },
+      {
+       "name": "rule",
+       "type": "text",
+       "rule": "the rule in one plain sentence"
+      },
+      {
+       "name": "section",
+       "type": "text",
+       "rule": "the paragraph, e.g. 1026.55(b)(1)"
+      },
+      {
+       "name": "source_url",
+       "type": "url",
+       "rule": "the eCFR page"
+      },
+      {
+       "name": "quote",
+       "type": "text",
+       "rule": "under 300 characters, word for word"
+      },
+      {
+       "name": "checked",
+       "type": "date",
+       "rule": "YYYY-MM-DD"
+      }
+     ],
+     "self_check": [
+      "Every row has a URL you opened yourself today, on the maker's, agency's or store's own site (never a blog, forum, wiki, reseller, or AI summary).",
+      "Every quote is copied word for word from that page or PDF page and is there now.",
+      "Every number has its unit in its own field; anything worked out shows its arithmetic in the field that says 'math'.",
+      "No row is a copy of another with the names changed.",
+      "The file is valid JSON (or exactly the Markdown asked for) and is named exactly as asked."
+     ],
+     "done_when": "12 rows, each quoted from the regulation or its official interpretation.",
+     "checks": [
+      "Claude opens three rows' pages and finds each quote.",
+      "Muse second-reads the file before anything is built on it."
+     ],
+     "rejected_if": [
+      "fewer rows than the count, or a row missing a field",
+      "a URL that does not open, is a home page or a search page, or does not say what the row claims",
+      "a quote that is not on the page it cites (Claude opens rows at random)",
+      "arithmetic that does not add up when Claude redoes it",
+      "a file saved anywhere but the folder named here, or under another name",
+      "a guess written as a fact (write 'not stated' and name the page you checked)",
+      "a rule paraphrased from a bank's or a blog's page instead of the regulation"
+     ]
+    },
+    {
+     "state": "now",
+     "added": "2026-12-07",
+     "id": "MID-GEM-18",
+     "title": "Midas: the newest card agreement on file for each of the 25 issuers in the library, from the CFPB's agreement database",
+     "due": "2026-12-16",
+     "why": "The issuers tab's minimums and penalty rates were read in November; the CFPB posts each issuer's current agreements every quarter.",
+     "unlocks": "The issuers tab shows when each issuer's terms were last filed, and Claude re-reads any that changed.",
+     "inputs": [
+      "https://www.consumerfinance.gov/credit-cards/agreements/"
+     ],
+     "steps": [
+      "For each issuer named in data/issuers.json, open its page in the CFPB credit card agreement database and record the newest agreement's product, its posting quarter and its penalty APR as printed."
+     ],
+     "deliver": {
+      "file": "midas_gemini_agreements-dates_{YYYYMMDD-HHMM}.json",
+      "folder": "Prometheus Hub/Pillars/Midas Ledger/incoming (AI drop files)/ (https://drive.google.com/drive/folders/19qbU6WlR_6xCWIN8BoQFw4lCujSKzV7d)",
+      "shape": "JSON array, one object per row, exactly the fields below"
+     },
+     "count": 25,
+     "fields": [
+      {
+       "name": "n",
+       "type": "number",
+       "rule": "row"
+      },
+      {
+       "name": "issuer",
+       "type": "text",
+       "rule": "as named in data/issuers.json"
+      },
+      {
+       "name": "product",
+       "type": "text",
+       "rule": "the newest agreement's product name"
+      },
+      {
+       "name": "posted",
+       "type": "text",
+       "rule": "the quarter the database gives, e.g. Q3 2026"
+      },
+      {
+       "name": "penalty_apr",
+       "type": "text",
+       "rule": "as printed, or 'none' or 'not stated'"
+      },
+      {
+       "name": "source_url",
+       "type": "url",
+       "rule": "the agreement or the issuer's database page"
+      },
+      {
+       "name": "checked",
+       "type": "date",
+       "rule": "YYYY-MM-DD"
+      }
+     ],
+     "self_check": [
+      "Every row has a URL you opened yourself today, on the maker's, agency's or store's own site (never a blog, forum, wiki, reseller, or AI summary).",
+      "Every quote is copied word for word from that page or PDF page and is there now.",
+      "Every number has its unit in its own field; anything worked out shows its arithmetic in the field that says 'math'.",
+      "No row is a copy of another with the names changed.",
+      "The file is valid JSON (or exactly the Markdown asked for) and is named exactly as asked."
+     ],
+     "done_when": "25 rows, one per issuer, each from the CFPB database.",
+     "checks": [
+      "Claude opens five rows' pages.",
+      "Muse second-reads a sample before anything is built on it."
+     ],
+     "rejected_if": [
+      "fewer rows than the count, or a row missing a field",
+      "a URL that does not open, is a home page or a search page, or does not say what the row claims",
+      "a quote that is not on the page it cites (Claude opens rows at random)",
+      "arithmetic that does not add up when Claude redoes it",
+      "a file saved anywhere but the folder named here, or under another name",
+      "a guess written as a fact (write 'not stated' and name the page you checked)"
+     ]
     }
    ]
   },
@@ -1196,7 +1348,7 @@
     {
      "id": "MID-MUS-04",
      "title": "Midas: second reader on Gemini's 60 verbatim card-agreement clauses",
-     "state": "now",
+     "state": "done",
      "added": "2026-11-22",
      "due": "2026-12-03",
      "why": "The clauses become test material for the statement parser; a wrong clause would teach the tests a wrong case.",
@@ -1236,6 +1388,116 @@
       "a URL that does not open, is a front page or a search page, or does not say what the row claims",
       "a quote that is not on the page it cites (Claude opens 10 rows at random)",
       "a file saved anywhere but the folder named here, or under another name"
+     ],
+     "closed": "2026-12-07",
+     "review": "Done 2026-12-07 (Claude): 15 of 15 drawn clauses agree word for word, every kind and meaning checked, every agreement date found on its document; the one defect (clause 31's 'August 2024' is a print stamp) is the fix for Gemini's corpus. Score 10/10 (hub CONTRIBUTOR_SCORES #271)."
+    },
+    {
+     "state": "now",
+     "added": "2026-12-07",
+     "id": "MID-MUS-05",
+     "title": "Midas: second reader on the library's new rules tab (12 rows drawn at random from data/rules.json)",
+     "due": "2026-12-12",
+     "why": "78 rows moved from the hub's retired Money pillar into Midas on 7 Dec; Muse read some of them in November, but not all, and never as one set.",
+     "unlocks": "Rows that fail come out of the tab or go back to Gemini to fix.",
+     "inputs": [
+      "https://github.com/jpavia10/midas-ledger/blob/main/data/rules.json"
+     ],
+     "steps": [
+      "Draw 12 rows across all six sections with a seeded random draw before opening any page; for each, open its source and check the quote word for word and that the rule says what the quote says."
+     ],
+     "deliver": {
+      "file": "midas_muse_rules-check_{YYYYMMDD-HHMM}.md",
+      "folder": "Prometheus Hub/Pillars/Midas Ledger/incoming (AI drop files)/ (https://drive.google.com/drive/folders/19qbU6WlR_6xCWIN8BoQFw4lCujSKzV7d)",
+      "shape": "a table, one row per checked row: section, head, what you found, agree or differ"
+     },
+     "count": 12,
+     "fields": [
+      {
+       "name": "section",
+       "type": "text",
+       "rule": "the section id"
+      },
+      {
+       "name": "head",
+       "type": "text",
+       "rule": "the row's heading"
+      },
+      {
+       "name": "found",
+       "type": "text",
+       "rule": "what the page says"
+      },
+      {
+       "name": "verdict",
+       "type": "text",
+       "rule": "agree | differ | could not open"
+      }
+     ],
+     "self_check": [
+      "Every row names the page you opened and what it showed.",
+      "The draw was made before any page was opened, and you say how."
+     ],
+     "done_when": "12 rows, each with a verdict.",
+     "checks": [
+      "Claude re-reads two of your rows."
+     ],
+     "rejected_if": [
+      "a verdict without the page's own words",
+      "rows chosen by hand instead of drawn"
+     ]
+    },
+    {
+     "state": "now",
+     "added": "2026-12-07",
+     "id": "MID-MUS-06",
+     "title": "Midas: second reader on Gemini's 30 statement lines (MID-GEM-15) once they land: 8 rows",
+     "due": "2026-12-16",
+     "why": "MID-GEM-15 reads minimum-payment and due-date lines from issuers' published sample statements; nothing is built on a Gemini file before a second read.",
+     "unlocks": "The lines that hold go into the library's minimum-payment trap.",
+     "inputs": [
+      "https://www.consumerfinance.gov/credit-cards/agreements/"
+     ],
+     "steps": [
+      "When midas_gemini_statement-lines_*.json is in the drop folder, draw 8 rows at random and check each against the sample statement it cites."
+     ],
+     "deliver": {
+      "file": "midas_muse_statement-check_{YYYYMMDD-HHMM}.md",
+      "folder": "Prometheus Hub/Pillars/Midas Ledger/incoming (AI drop files)/ (https://drive.google.com/drive/folders/19qbU6WlR_6xCWIN8BoQFw4lCujSKzV7d)",
+      "shape": "a table, one row per checked row: row, Gemini says, what you found, agree or differ"
+     },
+     "count": 8,
+     "fields": [
+      {
+       "name": "row",
+       "type": "number",
+       "rule": "Gemini's row number"
+      },
+      {
+       "name": "gemini",
+       "type": "text",
+       "rule": "what Gemini wrote"
+      },
+      {
+       "name": "found",
+       "type": "text",
+       "rule": "what the statement shows"
+      },
+      {
+       "name": "verdict",
+       "type": "text",
+       "rule": "agree | differ | could not open"
+      }
+     ],
+     "self_check": [
+      "Every row names the page you opened."
+     ],
+     "done_when": "8 rows, each with a verdict.",
+     "checks": [
+      "Claude re-reads two of your rows."
+     ],
+     "rejected_if": [
+      "a verdict without the page's own words"
      ]
     }
    ]

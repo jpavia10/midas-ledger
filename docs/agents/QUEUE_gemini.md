@@ -2,7 +2,9 @@
 
 # Midas Ledger · homework for Gemini
 
-Updated 2026-11-26 05:50 UTC · 2 open · Rules for every pillar: https://github.com/jpavia10/prometheus-hub/blob/main/AI_START_HERE.md. Your homework in every pillar on one page: Drive doc 'Prometheus Hub/Gemini/HOMEWORK — Gemini (every pillar)'.
+**LOADED (Joseph, 7 Dec 2026): you are the main worker and you are pushed hardest. You have at least 3 open tasks in every pillar, and more wherever there is real work. Every task is work a pillar will use and that someone checks: quality counts as much as the count.**
+
+Updated 2026-12-07 15:35 UTC · 4 open · Rules for every pillar: https://github.com/jpavia10/prometheus-hub/blob/main/AI_START_HERE.md. Your homework in every pillar on one page: Drive doc 'Prometheus Hub/Gemini/HOMEWORK — Gemini (every pillar)'.
 
 **WHEN A TASK IS DONE (this is what makes the Forge show it as done): open the ONE file forge-completions.json (Drive folder Sebastian, https://drive.google.com/file/d/1QEaQylVPtfbAczGDBkt4GAwIVGyY372W/view) and EDIT THAT FILE: add one entry to its "done" list, {"key": "<task id>", "by": "<your name>", "what": "<file name> in <folder>", "ts": "<now, UTC, ISO 8601>"}, set "updated", save. Never upload a new file named forge-completions.json: a second copy is invisible to the Forge until the twice-daily fold; the original reaches it at the next automatic sync (a few times a day).**
 
@@ -58,7 +60,111 @@ Updated 2026-11-26 05:50 UTC · 2 open · Rules for every pillar: https://github
 - a file saved anywhere but the folder named here, or under another name
 - a guess written as a fact (write 'not stated' and name the page you checked)
 
-## 2. MID-GEM-16 · Midas: the full 2026 and 2027 federal and California rate tables, not just the headline limits
+## 2. MID-GEM-17 · Midas: 12 more rows for the library's rules tab: Regulation Z on promotional and deferred-interest balances, late fees and penalty rates, from the regulation text
+
+**Due:** 2026-12-14 · **State:** now
+
+**Why:** The rules tab (live 7 Dec, data/rules.json) has Reg Z 1026.53 on payment allocation; the rules on deferred interest (1026.55), penalty rate increases (1026.55(b)(4)) and late fees (1026.52(b)) are what a payoff plan runs into next.
+
+**What it unlocks:** Midas shows them as a seventh section of the rules tab once Claude and Muse have checked them.
+
+**Read first:**
+- https://www.ecfr.gov/current/title-12/chapter-X/part-1026
+
+**Do this:**
+1. From the eCFR text of 12 CFR 1026 and its official interpretations (Supplement I): one row per rule a cardholder meets, in plain English, with the paragraph number and its own words.
+
+**Make:** `midas_gemini_regz-rules_{YYYYMMDD-HHMM}.json`
+
+**Save in:** Prometheus Hub/Pillars/Midas Ledger/incoming (AI drop files)/ (https://drive.google.com/drive/folders/19qbU6WlR_6xCWIN8BoQFw4lCujSKzV7d)
+
+**Shape:** `JSON array, one object per row, exactly the fields below`
+
+**Every field, exactly:**
+- `n` (number): row
+- `rule` (text): the rule in one plain sentence
+- `section` (text): the paragraph, e.g. 1026.55(b)(1)
+- `source_url` (url): the eCFR page
+- `quote` (text): under 300 characters, word for word
+- `checked` (date): YYYY-MM-DD
+
+**Before you save, check every one of these yourself:**
+- [ ] Every row has a URL you opened yourself today, on the maker's, agency's or store's own site (never a blog, forum, wiki, reseller, or AI summary).
+- [ ] Every quote is copied word for word from that page or PDF page and is there now.
+- [ ] Every number has its unit in its own field; anything worked out shows its arithmetic in the field that says 'math'.
+- [ ] No row is a copy of another with the names changed.
+- [ ] The file is valid JSON (or exactly the Markdown asked for) and is named exactly as asked.
+
+**How many:** 12
+
+**Done when:** 12 rows, each quoted from the regulation or its official interpretation.
+
+**How Claude checks it:**
+- Claude opens three rows' pages and finds each quote.
+- Muse second-reads the file before anything is built on it.
+
+**Not done (sent back) if:**
+- fewer rows than the count, or a row missing a field
+- a URL that does not open, is a home page or a search page, or does not say what the row claims
+- a quote that is not on the page it cites (Claude opens rows at random)
+- arithmetic that does not add up when Claude redoes it
+- a file saved anywhere but the folder named here, or under another name
+- a guess written as a fact (write 'not stated' and name the page you checked)
+- a rule paraphrased from a bank's or a blog's page instead of the regulation
+
+## 3. MID-GEM-18 · Midas: the newest card agreement on file for each of the 25 issuers in the library, from the CFPB's agreement database
+
+**Due:** 2026-12-16 · **State:** now
+
+**Why:** The issuers tab's minimums and penalty rates were read in November; the CFPB posts each issuer's current agreements every quarter.
+
+**What it unlocks:** The issuers tab shows when each issuer's terms were last filed, and Claude re-reads any that changed.
+
+**Read first:**
+- https://www.consumerfinance.gov/credit-cards/agreements/
+
+**Do this:**
+1. For each issuer named in data/issuers.json, open its page in the CFPB credit card agreement database and record the newest agreement's product, its posting quarter and its penalty APR as printed.
+
+**Make:** `midas_gemini_agreements-dates_{YYYYMMDD-HHMM}.json`
+
+**Save in:** Prometheus Hub/Pillars/Midas Ledger/incoming (AI drop files)/ (https://drive.google.com/drive/folders/19qbU6WlR_6xCWIN8BoQFw4lCujSKzV7d)
+
+**Shape:** `JSON array, one object per row, exactly the fields below`
+
+**Every field, exactly:**
+- `n` (number): row
+- `issuer` (text): as named in data/issuers.json
+- `product` (text): the newest agreement's product name
+- `posted` (text): the quarter the database gives, e.g. Q3 2026
+- `penalty_apr` (text): as printed, or 'none' or 'not stated'
+- `source_url` (url): the agreement or the issuer's database page
+- `checked` (date): YYYY-MM-DD
+
+**Before you save, check every one of these yourself:**
+- [ ] Every row has a URL you opened yourself today, on the maker's, agency's or store's own site (never a blog, forum, wiki, reseller, or AI summary).
+- [ ] Every quote is copied word for word from that page or PDF page and is there now.
+- [ ] Every number has its unit in its own field; anything worked out shows its arithmetic in the field that says 'math'.
+- [ ] No row is a copy of another with the names changed.
+- [ ] The file is valid JSON (or exactly the Markdown asked for) and is named exactly as asked.
+
+**How many:** 25
+
+**Done when:** 25 rows, one per issuer, each from the CFPB database.
+
+**How Claude checks it:**
+- Claude opens five rows' pages.
+- Muse second-reads a sample before anything is built on it.
+
+**Not done (sent back) if:**
+- fewer rows than the count, or a row missing a field
+- a URL that does not open, is a home page or a search page, or does not say what the row claims
+- a quote that is not on the page it cites (Claude opens rows at random)
+- arithmetic that does not add up when Claude redoes it
+- a file saved anywhere but the folder named here, or under another name
+- a guess written as a fact (write 'not stated' and name the page you checked)
+
+## 4. MID-GEM-16 · Midas: the full 2026 and 2027 federal and California rate tables, not just the headline limits
 
 **Due:** 2026-12-28 · **State:** now
 

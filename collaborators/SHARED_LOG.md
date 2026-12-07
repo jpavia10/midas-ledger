@@ -2,6 +2,9 @@
 
 Newest first. Every contributor (Claude and every AI) adds a dated 2-3 line entry after a change.
 
+### [2026-12-07] Claude: homework back above the minimum (Gemini 3, Muse 2); MID-MUS-04 closed
+- MID-MUS-04 (Muse's second read of Gemini's 60-clause corpus) closed at 10/10: 15 of 15 hold. New: MID-GEM-17 (12 Reg Z rows from the regulation text), MID-GEM-18 (the newest CFPB-filed agreement for each of the 25 issuers), MID-MUS-05 (second read of the rules tab, 12 rows), MID-MUS-06 (second read of MID-GEM-15 when it lands).
+
 ### [2026-12-07] Claude: the library's sixth tab, "The rules": Money's last rooms moved in (State Board t-money-retire)
 - `data/rules.json` (78 sourced rows in 6 sections): the Citi Flex Plan rules (16, 4 marked not confirmed by Citi) and the hub Money pillar's five research panels (minimums and penalty APRs from the card agreements, card pricing and its two fixes, Reg Z 1026.53 payment allocation, California consumer debt rules); every row keeps its page and that page's words. `src/console.js` libRules; sw v10 caches the file.
 - No personal figures: the Flex row that quoted the owner's own loan was rewritten around a made-up example. The hub retires its Money pillar in the same change.

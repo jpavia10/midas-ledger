@@ -2,49 +2,88 @@
 
 # Midas Ledger · homework for Muse
 
-Updated 2026-11-26 05:50 UTC · 1 open · Rules for every pillar: https://github.com/jpavia10/prometheus-hub/blob/main/AI_START_HERE.md. Your homework in every pillar on one page: Drive doc 'Prometheus Hub/Sebastian/HOMEWORK — Muse (every pillar)'.
+**Joseph, 7 Dec 2026: at least 2 open tasks in every pillar. Most are second reads and audits of sourced data the app already shows: open every page you cite, today.**
+
+Updated 2026-12-07 15:35 UTC · 2 open · Rules for every pillar: https://github.com/jpavia10/prometheus-hub/blob/main/AI_START_HERE.md. Your homework in every pillar on one page: Drive doc 'Prometheus Hub/Sebastian/HOMEWORK — Muse (every pillar)'.
 
 **WHEN A TASK IS DONE (this is what makes the Forge show it as done): open the ONE file forge-completions.json (Drive folder Sebastian, https://drive.google.com/file/d/1QEaQylVPtfbAczGDBkt4GAwIVGyY372W/view) and EDIT THAT FILE: add one entry to its "done" list, {"key": "<task id>", "by": "<your name>", "what": "<file name> in <folder>", "ts": "<now, UTC, ISO 8601>"}, set "updated", save. Never upload a new file named forge-completions.json: a second copy is invisible to the Forge until the twice-daily fold; the original reaches it at the next automatic sync (a few times a day).**
 
-## 1. MID-MUS-04 · Midas: second reader on Gemini's 60 verbatim card-agreement clauses
+## 1. MID-MUS-05 · Midas: second reader on the library's new rules tab (12 rows drawn at random from data/rules.json)
 
-**Due:** 2026-12-03 · **State:** now
+**Due:** 2026-12-12 · **State:** now
 
-**Why:** The clauses become test material for the statement parser; a wrong clause would teach the tests a wrong case.
+**Why:** 78 rows moved from the hub's retired Money pillar into Midas on 7 Dec; Muse read some of them in November, but not all, and never as one set.
 
-**What it unlocks:** Claude adds the checked clauses to the parser's test material (the parser itself stays as it is).
+**What it unlocks:** Rows that fail come out of the tab or go back to Gemini to fix.
 
 **Read first:**
-- Gemini's file midas_gemini_terms-corpus_20261121-*.json (MID-GEM-13)
+- https://github.com/jpavia10/midas-ledger/blob/main/data/rules.json
 
 **Do this:**
-1. Pick 15 clauses at random (say how), covering every 'kind'.
-2. Open each URL and check the quote is the agreement's own words, and that 'kind' and 'means' say what the clause says.
-3. List any clause whose agreement date is not on the document.
+1. Draw 12 rows across all six sections with a seeded random draw before opening any page; for each, open its source and check the quote word for word and that the rule says what the quote says.
 
-**Make:** `midas_muse_terms-check_{YYYYMMDD-HHMM}.md`
+**Make:** `midas_muse_rules-check_{YYYYMMDD-HHMM}.md`
 
 **Save in:** Prometheus Hub/Pillars/Midas Ledger/incoming (AI drop files)/ (https://drive.google.com/drive/folders/19qbU6WlR_6xCWIN8BoQFw4lCujSKzV7d)
 
-**Shape:** `markdown table: n | Gemini says | what I found | URL | agree/differ`
+**Shape:** `a table, one row per checked row: section, head, what you found, agree or differ`
 
 **Every field, exactly:**
-- `agree/differ` (agree or differ): differ needs what you found and where
+- `section` (text): the section id
+- `head` (text): the row's heading
+- `found` (text): what the page says
+- `verdict` (text): agree | differ | could not open
 
 **Before you save, check every one of these yourself:**
-- [ ] Every differ line says where you looked.
-- [ ] You did not change Gemini's file.
+- [ ] Every row names the page you opened and what it showed.
+- [ ] The draw was made before any page was opened, and you say how.
 
-**How many:** 15
+**How many:** 12
 
-**Done when:** Every picked clause checked with where you looked.
+**Done when:** 12 rows, each with a verdict.
 
 **How Claude checks it:**
-- Claude re-checks 3 of your differ lines.
+- Claude re-reads two of your rows.
 
 **Not done (sent back) if:**
-- fewer rows than the count, or a row missing a field
-- a row copied from another row with the names changed
-- a URL that does not open, is a front page or a search page, or does not say what the row claims
-- a quote that is not on the page it cites (Claude opens 10 rows at random)
-- a file saved anywhere but the folder named here, or under another name
+- a verdict without the page's own words
+- rows chosen by hand instead of drawn
+
+## 2. MID-MUS-06 · Midas: second reader on Gemini's 30 statement lines (MID-GEM-15) once they land: 8 rows
+
+**Due:** 2026-12-16 · **State:** now
+
+**Why:** MID-GEM-15 reads minimum-payment and due-date lines from issuers' published sample statements; nothing is built on a Gemini file before a second read.
+
+**What it unlocks:** The lines that hold go into the library's minimum-payment trap.
+
+**Read first:**
+- https://www.consumerfinance.gov/credit-cards/agreements/
+
+**Do this:**
+1. When midas_gemini_statement-lines_*.json is in the drop folder, draw 8 rows at random and check each against the sample statement it cites.
+
+**Make:** `midas_muse_statement-check_{YYYYMMDD-HHMM}.md`
+
+**Save in:** Prometheus Hub/Pillars/Midas Ledger/incoming (AI drop files)/ (https://drive.google.com/drive/folders/19qbU6WlR_6xCWIN8BoQFw4lCujSKzV7d)
+
+**Shape:** `a table, one row per checked row: row, Gemini says, what you found, agree or differ`
+
+**Every field, exactly:**
+- `row` (number): Gemini's row number
+- `gemini` (text): what Gemini wrote
+- `found` (text): what the statement shows
+- `verdict` (text): agree | differ | could not open
+
+**Before you save, check every one of these yourself:**
+- [ ] Every row names the page you opened.
+
+**How many:** 8
+
+**Done when:** 8 rows, each with a verdict.
+
+**How Claude checks it:**
+- Claude re-reads two of your rows.
+
+**Not done (sent back) if:**
+- a verdict without the page's own words

@@ -1,5 +1,5 @@
 /* Midas Ledger. Network first. Same-origin shell only. No secrets. */
-var CACHE = "midas-ledger-v9-today";
+var CACHE = "midas-ledger-v10-rules";
 var SHELL = [
   "./",
   "./index.html",
@@ -8,6 +8,7 @@ var SHELL = [
   "./midas.js",
   "./data/issuers.json",
   "./data/offers.json",
+  "./data/rules.json",
   "./data/payoff-cases.json",
   "./manifest.webmanifest",
   "./manifest.json",

@@ -2,6 +2,10 @@
 
 Newest first. Every contributor (Claude and every AI) adds a dated 2-3 line entry after a change.
 
+### [2026-12-07] Claude: the library's sixth tab, "The rules": Money's last rooms moved in (State Board t-money-retire)
+- `data/rules.json` (78 sourced rows in 6 sections): the Citi Flex Plan rules (16, 4 marked not confirmed by Citi) and the hub Money pillar's five research panels (minimums and penalty APRs from the card agreements, card pricing and its two fixes, Reg Z 1026.53 payment allocation, California consumer debt rules); every row keeps its page and that page's words. `src/console.js` libRules; sw v10 caches the file.
+- No personal figures: the Flex row that quoted the owner's own loan was rewritten around a made-up example. The hub retires its Money pillar in the same change.
+
 ### [2026-11-25] Claude: Midas v4, rebuilt from the owner's verdict ("it used to be a lot better ... no logic poor effort ... a pillar that will share data to other pillars")
 - Found by rendering Nov 4, Nov 5, Nov 10 and live side by side: since the Nov 10 kit alignment the first screen was a clock, a two-row tab bar sat on the money, the kit's sticky `.bar` had broken the floor bar, the debt list ran in a hard-coded phase order that disagreed with the plan, the paid-down bar mixed the mortgage in and out, net worth lived under Flow.
 - Now five tabs, one job each: Today (safe to spend = available − everything due before payday − the floor; one dated due list from the cards' terms and the recurring charges; what needs you with what to do; the way out; owed, credit used, net worth), Spend, Debt (cards, loans and the mortgage apart, credit used, the plan in its real order, what if, the library), Worth (net worth, trend, what the other pillars know: Hearth's contents), Book (pages, log, sharing). `src/today.js`, `src/share.js` (`prometheus.midas.summary`: totals and dates only), tests `test/today.test.mjs`; 35 + 51 pass.

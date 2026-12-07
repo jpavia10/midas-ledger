@@ -124,7 +124,7 @@ function typedView(root) {
 }
 
 /* ------------------------------------------------------------------ library ------------------------------------------------------------------ */
-const LIB = [["trap", "Minimum trap"], ["issuers", "Issuers"], ["promos", "Promo traps"], ["hardship", "Hardship"], ["cases", "Worked cases"]];
+const LIB = [["trap", "Minimum trap"], ["issuers", "Issuers"], ["promos", "Promo traps"], ["hardship", "Hardship"], ["cases", "Worked cases"], ["rules", "The rules"]];
 let libTab = "trap", libDrawn = false, libReady = Promise.resolve();
 const spark = (vals, label) => {
   const w = 320, h = 64, max = Math.max(...vals, 1), n = Math.max(1, vals.length - 1);
@@ -211,12 +211,22 @@ async function libCases(box) {
       <ul class="lib-list">${c.debts.map((d) => `<li><b>${esc(d.name)}</b><small>${money(d.balance)} at ${esc(d.apr)} % · minimum ${money(d.min)} · paid off in month ${esc(k.r.payoff_month[d.name] ?? "—")}</small></li>`).join("")}</ul>`; };
   pick.addEventListener("change", calc); calc();
 }
+/* The rules, sourced (7 Dec 2026): the Citi Flex Plan rules and the card-agreement, Reg Z and California debt panels that lived in the hub's
+   retired Money pillar (data/rules.json). Every row keeps the page it came from and that page's own words; public research only. */
+async function libRules(box) {
+  const r = await data("rules");
+  box.innerHTML = r.sections.map((s) => `<article class="card glass"><h3>${esc(s.title)} <span class="tag">${s.rows.length}</span></h3>${s.intro ? `<p class="meta">${esc(s.intro)}</p>` : ""}
+    <ul class="lib-list">${s.rows.map((x) => `<li><details><summary><b>${esc(x.head)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}${x.unconfirmed ? `<small class="warn">not confirmed by the issuer</small>` : ""}</summary>
+      ${(x.lines || []).map(([k, v]) => `<p><b>${esc(k)}:</b> ${esc(v)}</p>`).join("")}${x.quote ? `<blockquote class="meta">${esc(x.quote)}</blockquote>` : ""}
+      ${/^https:\/\//.test(x.url || "") ? `<p><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">The source</a></p>` : ""}</details></li>`).join("")}</ul></article>`).join("")
+    + `<p class="meta">Read ${esc(r.as_of)}. Open the source before relying on a figure.</p>`;
+}
 function drawLib(root) { libReady = drawLib1(root); return libReady; }
 async function drawLib1(root) {
   const box = root.querySelector("[data-lib-box]"); if (!box) return; libDrawn = true;
   root.querySelectorAll("[data-lib]").forEach((b) => b.setAttribute("aria-selected", String(b.getAttribute("data-lib") === libTab)));
   box.innerHTML = `<p class="meta">Loading…</p>`;
-  try { await ({ trap: libTrap, issuers: libIssuers, promos: libPromos, hardship: libHardship, cases: libCases })[libTab](box); }
+  try { await ({ trap: libTrap, issuers: libIssuers, promos: libPromos, hardship: libHardship, cases: libCases, rules: libRules })[libTab](box); }
   catch (e) { box.innerHTML = `<p class="meta">The library could not be loaded on this connection. It opens once the page is back online.</p>`; }
 }
 

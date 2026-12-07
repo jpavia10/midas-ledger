@@ -1,0 +1,606 @@
+{
+ "from": "midas_gemini_terms-corpus_20261121-1305.json (Gemini, MID-GEM-13; second read by Muse, MID-MUS-04, 15 of 15 hold)",
+ "deferred": "Claude's reading (2026-12-07): true when the wording describes interest charged back to the purchase date unless the balance is paid in full",
+ "rows": [
+  {
+   "n": 1,
+   "issuer": "Chase",
+   "agreement_date": "September 30, 2026",
+   "kind": "promo",
+   "means": "Any unpaid balance left after a promotional financing period ends starts accruing interest at your regular variable Purchase APR.",
+   "url": "https://www.chase.com/content/dam/chase-ux/feed/cmaonline/Chase/COL00067.pdf",
+   "quote": "If you do not pay the full amount of your promotional balance, any remaining amount after the promotion ends will accrue interest at your standard Purchase APR as set forth above.",
+   "deferred": false
+  },
+  {
+   "n": 2,
+   "issuer": "Chase",
+   "agreement_date": "September 30, 2026",
+   "kind": "minimum",
+   "means": "If you choose Equal Pay promotional financing, each monthly installment is added in full to your required minimum payment.",
+   "url": "https://www.chase.com/content/dam/chase-ux/feed/cmaonline/Chase/COL00067.pdf",
+   "quote": "With Equal Pay, your minimum payment will include the full amount of the promotional financing payment due each billing cycle.",
+   "deferred": false
+  },
+  {
+   "n": 3,
+   "issuer": "Chase",
+   "agreement_date": "September 30, 2026",
+   "kind": "minimum",
+   "means": "Any amount you pay above the required minimum goes first toward the statement balance carrying the highest interest rate.",
+   "url": "https://www.chase.com/content/dam/chase-ux/feed/cmaonline/Chase/COL00067.pdf",
+   "quote": "Any payment above your minimum payment would generally then be applied to the balance on your monthly statement with the highest APR first.",
+   "deferred": false
+  },
+  {
+   "n": 4,
+   "issuer": "American Express",
+   "agreement_date": "10/08/2025",
+   "kind": "promo",
+   "means": "A promotional balance transfer offer can override the standard balance transfer fee if a different fee is disclosed in the offer.",
+   "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-adhoc-2025-10-08/cps-lending/blue-cash-preferred-10-08-2025.pdf",
+   "quote": "A different fee may apply if stated in a promotional offer or at the time of a transaction.",
+   "deferred": false
+  },
+  {
+   "n": 5,
+   "issuer": "American Express",
+   "agreement_date": "10/08/2025",
+   "kind": "minimum",
+   "means": "Your monthly minimum payment is capped at your statement's New Balance, so you never owe more than your total billed balance.",
+   "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-adhoc-2025-10-08/cps-lending/blue-cash-preferred-10-08-2025.pdf",
+   "quote": "Your Minimum Payment Due will not exceed your New Balance.",
+   "deferred": false
+  },
+  {
+   "n": 6,
+   "issuer": "American Express",
+   "agreement_date": "10/08/2025",
+   "kind": "minimum",
+   "means": "Payments above your minimum go first to the highest-APR balance, then to lower-APR balances, and finally to Plan It installment balances.",
+   "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-adhoc-2025-10-08/cps-lending/blue-cash-preferred-10-08-2025.pdf",
+   "quote": "After the Minimum Payment Due has been paid, we apply your payments to the balance subject to the highest interest rate, then to balances subject to lower interest rates, and then to any Plan balances.",
+   "deferred": false
+  },
+  {
+   "n": 7,
+   "issuer": "Citibank",
+   "agreement_date": "not stated",
+   "kind": "promo",
+   "means": "Individual purchases or balance transfers on your account can carry their own separate promotional APR alongside regular balances.",
+   "url": "https://www.citi.com/CRD/PDF/CMA/cardAgreement/CMA_PID408.pdf",
+   "quote": "For example, you may make a Purchase or Balance Transfer that's subject to a promotional APR.",
+   "deferred": false
+  },
+  {
+   "n": 8,
+   "issuer": "Citibank",
+   "agreement_date": "not stated",
+   "kind": "minimum",
+   "means": "Your required minimum payment will never be larger than your total statement New Balance.",
+   "url": "https://www.citi.com/CRD/PDF/CMA/cardAgreement/CMA_PID408.pdf",
+   "quote": "The Minimum Payment Due is never more than the New Balance.",
+   "deferred": false
+  },
+  {
+   "n": 9,
+   "issuer": "Citibank",
+   "agreement_date": "not stated",
+   "kind": "minimum",
+   "means": "Citibank controls which balances receive the portion of your payment up to the Minimum Payment Due.",
+   "url": "https://www.citi.com/CRD/PDF/CMA/cardAgreement/CMA_PID408.pdf",
+   "quote": "We decide how to apply your payments, up to the Minimum Payment Due, to the balances on your Account.",
+   "deferred": false
+  },
+  {
+   "n": 10,
+   "issuer": "Capital One",
+   "agreement_date": "March 31, 2026",
+   "kind": "promo",
+   "means": "If your card starts with a $0 introductory membership fee, Capital One can bill the standard fee as soon as that intro period ends.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/CAPITAL_ONE_NATIONAL_ASSOCIATION/Credit_Card_Agreement_for_Consumer_No_Preset_Spending_Limit_Cards_in_Capital_One_N.A..pdf-559129.pdf",
+   "quote": "If your Account terms include a $0 introductory Fee, we may charge the first Fee when the introductory period ends.",
+   "deferred": false
+  },
+  {
+   "n": 11,
+   "issuer": "Capital One",
+   "agreement_date": "March 31, 2026",
+   "kind": "minimum",
+   "means": "Merchant refunds and statement credits lower what you owe overall, but they do not count toward satisfying your monthly minimum payment.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/CAPITAL_ONE_NATIONAL_ASSOCIATION/Credit_Card_Agreement_for_Consumer_No_Preset_Spending_Limit_Cards_in_Capital_One_N.A..pdf-559129.pdf",
+   "quote": "Returns and other credits to your Account will reduce your Account balance, but they will not change your minimum payment amount.",
+   "deferred": false
+  },
+  {
+   "n": 12,
+   "issuer": "Capital One",
+   "agreement_date": "March 31, 2026",
+   "kind": "minimum",
+   "means": "Any payment dollars above your minimum payment are directed to your highest-APR balance first and then downward by APR.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/CAPITAL_ONE_NATIONAL_ASSOCIATION/Credit_Card_Agreement_for_Consumer_No_Preset_Spending_Limit_Cards_in_Capital_One_N.A..pdf-559129.pdf",
+   "quote": "We apply any part of your payment exceeding your minimum payment to the balance with the highest APR, and then to balances with lower APRs.",
+   "deferred": false
+  },
+  {
+   "n": 13,
+   "issuer": "Bank of America",
+   "agreement_date": "June 30, 2023",
+   "kind": "promo",
+   "means": "Carrying a promotional or introductory balance from month to month causes you to lose the grace period on regular purchases, which then accrue interest.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/QCCA2Q2023/BANK_OF_AMERICA_NATIONAL_ASSOCIATION/VISA-MC-SECURED-English-290258.pdf",
+   "quote": "If you revolve your balance to take advantage of a Promotional or Introductory Offer, all transactions and balances, including purchases, will be charged interest.",
+   "deferred": false
+  },
+  {
+   "n": 14,
+   "issuer": "Bank of America",
+   "agreement_date": "June 30, 2023",
+   "kind": "minimum",
+   "means": "Your monthly minimum payment combines any unpaid past-due amounts with the current cycle's calculated payment.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/QCCA2Q2023/BANK_OF_AMERICA_NATIONAL_ASSOCIATION/VISA-MC-SECURED-English-290258.pdf",
+   "quote": "The Total Minimum Payment Due is the sum of all past due amounts plus the Current Payment.",
+   "deferred": false
+  },
+  {
+   "n": 15,
+   "issuer": "Bank of America",
+   "agreement_date": "June 30, 2023",
+   "kind": "minimum",
+   "means": "Any amount paid over your required minimum is applied to higher-interest balances before lower-interest balances.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/QCCA2Q2023/BANK_OF_AMERICA_NATIONAL_ASSOCIATION/VISA-MC-SECURED-English-290258.pdf",
+   "quote": "Payment amounts in excess of your Total Minimum Payment Due will be applied to balances with higher APRs before balances with lower APRs.",
+   "deferred": false
+  },
+  {
+   "n": 16,
+   "issuer": "Wells Fargo",
+   "agreement_date": "October 2022",
+   "kind": "deferred",
+   "means": "Interest accrues in the background during a special terms period and is only added to your balance if you fail to pay off the full promotional balance in time.",
+   "url": "https://retailservices.wellsfargo.com/pdf/ccra/home_projects.pdf",
+   "quote": "The deferred interest charge will not be added to the balance unless you do not pay the balance in full by the end of the special terms period.",
+   "deferred": true
+  },
+  {
+   "n": 17,
+   "issuer": "Wells Fargo",
+   "agreement_date": "October 2022",
+   "kind": "no-interest-if-paid",
+   "means": "Missing the full payoff deadline on a No Interest if Paid in Full promotion triggers retroactive 28.99% interest charged all the way back to the purchase date.",
+   "url": "https://retailservices.wellsfargo.com/pdf/ccra/home_projects.pdf",
+   "quote": "If the purchase balance is not paid in full within the special terms period, interest will be charged to your Account from the purchase date at a rate of 28.99%.",
+   "deferred": true
+  },
+  {
+   "n": 18,
+   "issuer": "Wells Fargo",
+   "agreement_date": "October 2022",
+   "kind": "minimum",
+   "means": "Wells Fargo chooses how to allocate any payment up to your Minimum Payment Due across your balances.",
+   "url": "https://retailservices.wellsfargo.com/pdf/ccra/home_projects.pdf",
+   "quote": "We apply payment amounts equal to or less than the Minimum Payment Due at our discretion.",
+   "deferred": false
+  },
+  {
+   "n": 19,
+   "issuer": "Discover",
+   "agreement_date": "09/30/25",
+   "kind": "promo",
+   "means": "Discover tracks promotional balances like promotional balance transfers in separate transaction categories from standard purchases and cash advances.",
+   "url": "https://www.discover.com/content/dam/discover/en_us/credit-cards/card-portfolio/docs/cma/Secured_Cardmember_Agreement_093025.pdf",
+   "quote": "Transaction Categories include standard Purchases, standard Cash Advances and different promotional balances, such as Balance Transfers.",
+   "deferred": false
+  },
+  {
+   "n": 20,
+   "issuer": "Discover",
+   "agreement_date": "09/30/25",
+   "kind": "minimum",
+   "means": "After calculating your required minimum payment, Discover rounds the dollar figure up to the next whole dollar.",
+   "url": "https://www.discover.com/content/dam/discover/en_us/credit-cards/card-portfolio/docs/cma/Secured_Cardmember_Agreement_093025.pdf",
+   "quote": "The Minimum Payment Due is rounded up to the nearest dollar.",
+   "deferred": false
+  },
+  {
+   "n": 21,
+   "issuer": "Discover",
+   "agreement_date": "09/30/25",
+   "kind": "minimum",
+   "means": "Any payment amount above your minimum payment goes first to balances carrying higher APRs before lower-APR balances.",
+   "url": "https://www.discover.com/content/dam/discover/en_us/credit-cards/card-portfolio/docs/cma/Secured_Cardmember_Agreement_093025.pdf",
+   "quote": "Each billing period, we will generally apply amounts you pay that exceed the Minimum Payment Due to balances with higher APRs before balances with lower APRs as of the date we credit your payment.",
+   "deferred": false
+  },
+  {
+   "n": 22,
+   "issuer": "U.S. Bank",
+   "agreement_date": "September 30, 2020",
+   "kind": "promo",
+   "means": "Unless the offer states otherwise, an intro or promotional APR stays active through the final day of the billing cycle in which it expires.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/US_Bancorp/Cardmember_Agreement_for_US_Bank_American_Express_Credit_Card_Accounts.pdf",
+   "quote": "Unless the Offer Materials state otherwise, an introductory or promotional rate will remain in effect until the last day of the billing cycle in which the introductory or promotional rate expires.",
+   "deferred": false
+  },
+  {
+   "n": 23,
+   "issuer": "U.S. Bank",
+   "agreement_date": "September 30, 2020",
+   "kind": "minimum",
+   "means": "Paying extra in one month reduces your balance, but it does not let you skip or reduce the next month's required minimum payment.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/US_Bancorp/Cardmember_Agreement_for_US_Bank_American_Express_Credit_Card_Accounts.pdf",
+   "quote": "Any Minimum Payment or additional amount you pay each month will not prepay any future Minimum Payments required, or change your obligation to make at least a Minimum Payment by the Payment Due Date.",
+   "deferred": false
+  },
+  {
+   "n": 24,
+   "issuer": "U.S. Bank",
+   "agreement_date": "September 30, 2020",
+   "kind": "minimum",
+   "means": "Statement credits from promotions or rewards redemptions lower your total balance but do not count toward your required monthly minimum payment.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/US_Bancorp/Cardmember_Agreement_for_US_Bank_American_Express_Credit_Card_Accounts.pdf",
+   "quote": "Any statement credit that results from a promotional offer or rewards redemption, if applicable, will only be applied to the Account balance and not satisfy any portion of the Minimum Payment requirements for this Account.",
+   "deferred": false
+  },
+  {
+   "n": 25,
+   "issuer": "Barclays",
+   "agreement_date": "09/30/2026",
+   "kind": "promo",
+   "means": "Barclays may optionally offer promotional APR or fixed-fee installment plans (Easy Pay Offers) on qualifying purchases.",
+   "url": "https://cards.barclaycardus.com/banking/cardmember-agreement/gap-cobrand/standard-credit-agreement/",
+   "quote": "From time to time, we may, at our discretion, make certain promotional APR or fixed fee offers available for certain Purchases (“Easy Pay Offers”).",
+   "deferred": false
+  },
+  {
+   "n": 26,
+   "issuer": "Barclays",
+   "agreement_date": "09/30/2026",
+   "kind": "minimum",
+   "means": "Your required minimum payment can sometimes be smaller than the interest and fees charged that cycle, which can cause your balance to grow.",
+   "url": "https://cards.barclaycardus.com/banking/cardmember-agreement/gap-cobrand/standard-credit-agreement/",
+   "quote": "In certain instances, your Minimum Payment Due may be less than the total fees and interest assessed that billing cycle.",
+   "deferred": false
+  },
+  {
+   "n": 27,
+   "issuer": "Barclays",
+   "agreement_date": "09/30/2026",
+   "kind": "minimum",
+   "means": "Payments exceeding your required minimum are generally applied first to the balances with the highest interest rates.",
+   "url": "https://cards.barclaycardus.com/banking/cardmember-agreement/gap-cobrand/standard-credit-agreement/",
+   "quote": "Subject to any mandatory provisions of applicable law, in most instances, we will allocate any amount over your minimum payment to the highest APR balances first.",
+   "deferred": false
+  },
+  {
+   "n": 28,
+   "issuer": "Synchrony Bank",
+   "agreement_date": "9/2022",
+   "kind": "deferred",
+   "means": "If you leave even a small unpaid balance on a deferred-interest purchase when the promo ends, Synchrony charges retroactive interest from the original purchase date at your variable purchase APR.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/QCCA/SYNCHRONY_FINANCIAL/PayPal_Credit_Account_Agreement_and_Pricing_Addendum.pdf",
+   "quote": "For each deferred interest purchase, if the deferred interest purchase balance is not paid in full within the promotional period, interest will be imposed from the date of purchase at the variable purchase APR that applies to your account when the deferred interest purchase is made.",
+   "deferred": true
+  },
+  {
+   "n": 29,
+   "issuer": "Synchrony Bank",
+   "agreement_date": "9/2022",
+   "kind": "no-interest-if-paid",
+   "means": "Under a No Payments + No Interest if Paid in Full promotion, no monthly payment is required before the promotional expiration date.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/QCCA/SYNCHRONY_FINANCIAL/PayPal_Credit_Account_Agreement_and_Pricing_Addendum.pdf",
+   "quote": "There is no payment due for a “No Payments + No Interest if paid in full purchase” prior to its expiration date.",
+   "deferred": true
+  },
+  {
+   "n": 30,
+   "issuer": "Synchrony Bank",
+   "agreement_date": "9/2022",
+   "kind": "minimum",
+   "means": "Synchrony has full discretion over how to allocate the portion of your payment up to the required minimum across different balances.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/QCCA/SYNCHRONY_FINANCIAL/PayPal_Credit_Account_Agreement_and_Pricing_Addendum.pdf",
+   "quote": "We will apply the required total minimum payment to balances on your account using any method we choose.",
+   "deferred": false
+  },
+  {
+   "n": 31,
+   "issuer": "Bread Financial / Comenity",
+   "agreement_date": "August 2024",
+   "kind": "deferred",
+   "means": "When a deferred-interest promo expires unpaid, both the remaining principal and all back-dated interest from the purchase date roll into your regular purchase balance and accrue standard interest.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/QCCA2Q2024/Comenity_Capital_Bank/Good_Sam_Rewards_Visa%C2%AE_Credit_Card_-_Current_Credit_Card_Agreements-256577.pdf",
+   "quote": "After the promotional period, any remaining balance and interest from the transaction date is added to the regular purchase balance and is subject to interest at the then-current rate for regular purchases.",
+   "deferred": true
+  },
+  {
+   "n": 32,
+   "issuer": "Bread Financial / Comenity",
+   "agreement_date": "August 2024",
+   "kind": "no-interest-if-paid",
+   "means": "You avoid interest on qualifying promotional purchases only if you pay the full promotional balance within 6, 9, or 12 months while making required monthly payments.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/QCCA2Q2024/Comenity_Capital_Bank/Good_Sam_Rewards_Visa%C2%AE_Credit_Card_-_Current_Credit_Card_Agreements-256577.pdf",
+   "quote": "Deferred Interest, Payment Required: No interest if paid in full within 6, 9, or 12 months.",
+   "deferred": true
+  },
+  {
+   "n": 33,
+   "issuer": "Bread Financial / Comenity",
+   "agreement_date": "August 2024",
+   "kind": "minimum",
+   "means": "Paying only the monthly minimum may leave an unpaid balance at the end of a promotional period, triggering deferred interest.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/QCCA2Q2024/Comenity_Capital_Bank/Good_Sam_Rewards_Visa%C2%AE_Credit_Card_-_Current_Credit_Card_Agreements-256577.pdf",
+   "quote": "Minimum payments are not guaranteed to pay the promotional plan balance within the promotional period.",
+   "deferred": false
+  },
+  {
+   "n": 34,
+   "issuer": "Apple Card / Goldman Sachs",
+   "agreement_date": "09/30/2026",
+   "kind": "promo",
+   "means": "To keep your interest-free grace period on regular purchases, your monthly payment must include the scheduled monthly installment for any Apple Card financing plans.",
+   "url": "https://www.goldmansachs.com/terms-and-conditions/Apple-Card-Customer-Agreement.pdf",
+   "quote": "The Monthly Balance includes any amounts subject to financing plans (such as Apple Card Monthly Installments) that must be paid each month to maintain or regain a Grace Period.",
+   "deferred": false
+  },
+  {
+   "n": 35,
+   "issuer": "Apple Card / Goldman Sachs",
+   "agreement_date": "09/30/2026",
+   "kind": "promo",
+   "means": "You can carry a 0% Apple Card financing plan without paying interest on new everyday purchases as long as you pay your adjusted monthly balance in full by the due date.",
+   "url": "https://www.goldmansachs.com/terms-and-conditions/Apple-Card-Customer-Agreement.pdf",
+   "quote": "We will not charge you any interest on purchases if you pay your entire balance (adjusted for any financing plan) by the due date each month.",
+   "deferred": false
+  },
+  {
+   "n": 36,
+   "issuer": "Apple Card / Goldman Sachs",
+   "agreement_date": "09/30/2026",
+   "kind": "minimum",
+   "means": "Unredeemed Daily Cash rewards do not earn interest and are not factored in when Goldman Sachs calculates your interest or Minimum Payment Due.",
+   "url": "https://www.goldmansachs.com/terms-and-conditions/Apple-Card-Customer-Agreement.pdf",
+   "quote": "Any accrued but unredeemed Daily Cash will not earn or accrue any interest, and we do not consider this Daily Cash when calculating the interest or Minimum Payment Due on your Account.",
+   "deferred": false
+  },
+  {
+   "n": 37,
+   "issuer": "Navy Federal Credit Union",
+   "agreement_date": "11-26",
+   "kind": "promo",
+   "means": "Once a promotional APR period ends, any unpaid promotional balance shifts to your regular Standard APR or Cash Advance APR.",
+   "url": "https://www.navyfederal.org/content/dam/nfculibs/pdfs/credit-debit-cards/nfcu_573cc.pdf",
+   "quote": "After the promotional APR expires, the remaining balance incurred under the promotion will be subject to your Standard APR or Cash Advance APR, as applicable.",
+   "deferred": false
+  },
+  {
+   "n": 38,
+   "issuer": "Navy Federal Credit Union",
+   "agreement_date": "11-26",
+   "kind": "minimum",
+   "means": "Navy Federal applies your minimum payment to interest and fees first before reducing your principal balance.",
+   "url": "https://www.navyfederal.org/content/dam/nfculibs/pdfs/credit-debit-cards/nfcu_573cc.pdf",
+   "quote": "In general, we will apply your minimum payment to interest and fees first before applying it to principal balances.",
+   "deferred": false
+  },
+  {
+   "n": 39,
+   "issuer": "Navy Federal Credit Union",
+   "agreement_date": "11-26",
+   "kind": "minimum",
+   "means": "Any payment dollars above your minimum payment go first to the highest-APR balance and then to lower-APR balances in descending order.",
+   "url": "https://www.navyfederal.org/content/dam/nfculibs/pdfs/credit-debit-cards/nfcu_573cc.pdf",
+   "quote": "Any payment amount in excess of the minimum payment will be allocated to the balance with the highest APR and any remaining portion to the other balances in descending order based on the APR.",
+   "deferred": false
+  },
+  {
+   "n": 40,
+   "issuer": "USAA",
+   "agreement_date": "not stated",
+   "kind": "promo",
+   "means": "Specific rules for any USAA promotional APR offer are spelled out either in your Pricing Schedule or in a separate offer notice.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/usaa-savings-bank_Credit%20Card%20Agreement%20and%20Disclosures.pdf",
+   "quote": "The terms of the Promotional APR are either described in the Pricing Schedule or in a separate letter or document.",
+   "deferred": false
+  },
+  {
+   "n": 41,
+   "issuer": "USAA",
+   "agreement_date": "not stated",
+   "kind": "minimum",
+   "means": "USAA chooses the order in which your minimum payment and non-payment credits are applied across your account balances.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/usaa-savings-bank_Credit%20Card%20Agreement%20and%20Disclosures.pdf",
+   "quote": "We may apply Minimum Payments and other credits other than payments in any order we deem appropriate.",
+   "deferred": false
+  },
+  {
+   "n": 42,
+   "issuer": "USAA",
+   "agreement_date": "not stated",
+   "kind": "minimum",
+   "means": "Any amount you pay above the minimum payment is directed to the balance with the highest interest rate first.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/usaa-savings-bank_Credit%20Card%20Agreement%20and%20Disclosures.pdf",
+   "quote": "Amounts paid in excess of a Minimum Payment are applied to the balance with the highest APR.",
+   "deferred": false
+  },
+  {
+   "n": 43,
+   "issuer": "PNC Bank",
+   "agreement_date": "10/26",
+   "kind": "promo",
+   "means": "Making a late payment allows PNC Bank to cancel your introductory APR early and move your balance to the higher Penalty APR.",
+   "url": "https://www.pnc.com/content/dam/pnc-com/pdf/personal/CreditCards/spend-wise-rates.pdf",
+   "quote": "We may end your introductory APRs and apply the Penalty APR if you make a late payment.",
+   "deferred": false
+  },
+  {
+   "n": 44,
+   "issuer": "PNC Bank",
+   "agreement_date": "10/26",
+   "kind": "promo",
+   "means": "New cardholders receive a 0% introductory APR on purchases for the first 18 months after opening the account.",
+   "url": "https://www.pnc.com/content/dam/pnc-com/pdf/personal/CreditCards/spend-wise-rates.pdf",
+   "quote": "0%introductory APR for the first 18 months following account opening.",
+   "deferred": false
+  },
+  {
+   "n": 45,
+   "issuer": "PNC Bank",
+   "agreement_date": "10/26",
+   "kind": "minimum",
+   "means": "Any dollars paid above your minimum payment due are applied to higher-APR balances before lower-APR balances.",
+   "url": "https://www.pnc.com/content/dam/pnc-com/pdf/personal/CreditCards/spend-wise-rates.pdf",
+   "quote": "However, any payment you make in excess of the minimum payment due will be allocated to balances with higher APRs before balances with lower APRs.",
+   "deferred": false
+  },
+  {
+   "n": 46,
+   "issuer": "TD Bank",
+   "agreement_date": "May 2021",
+   "kind": "deferred",
+   "means": "If the promotional window ends unpaid or you fall 60 days past due, TD Bank revokes the promo and charges all accrued deferred interest.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/TD_Bank_NA/Tourneau_Account_Summary_Table_and_Cardholder_Agreement.pdf",
+   "quote": "After the Promotional Offer period has expired or your Account becomes 60 days past due, your Promotional Offer will be revoked and the deferred interest will be assessed.",
+   "deferred": true
+  },
+  {
+   "n": 47,
+   "issuer": "TD Bank",
+   "agreement_date": "May 2021",
+   "kind": "no-interest-if-paid",
+   "means": "Paying only the monthly minimum will not clear the balance in time, so you will be hit with retroactive deferred interest unless you pay extra.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/TD_Bank_NA/Tourneau_Account_Summary_Table_and_Cardholder_Agreement.pdf",
+   "quote": "Making only the minimum monthly payment will not pay off the promotional balance by the end of the promotional period and deferred interest will be assessed.",
+   "deferred": true
+  },
+  {
+   "n": 48,
+   "issuer": "TD Bank",
+   "agreement_date": "May 2021",
+   "kind": "minimum",
+   "means": "Returns, refunds, and statement credits reduce your overall balance but do not count toward your required monthly minimum payment.",
+   "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/TD_Bank_NA/Tourneau_Account_Summary_Table_and_Cardholder_Agreement.pdf",
+   "quote": "Credits, adjustments, refunds and similar Account transactions will not reduce your Minimum Payment Due.",
+   "deferred": false
+  },
+  {
+   "n": 49,
+   "issuer": "BMO Bank",
+   "agreement_date": "10/2026",
+   "kind": "promo",
+   "means": "A late payment lets BMO Bank revoke your introductory APR early and start charging the standard variable APR.",
+   "url": "https://www.bmo.com/en-us/pdf/credit/standardcreditcards.pdf",
+   "quote": "We may end your introductory APR and apply the standard APR if you make a late payment.",
+   "deferred": false
+  },
+  {
+   "n": 50,
+   "issuer": "BMO Bank",
+   "agreement_date": "10/2026",
+   "kind": "promo",
+   "means": "Qualifying purchases carry a 0% introductory APR for the first 15 months from the date you open your account.",
+   "url": "https://www.bmo.com/en-us/pdf/credit/standardcreditcards.pdf",
+   "quote": "0% introductory APR for 15 months from account opening date.",
+   "deferred": false
+  },
+  {
+   "n": 51,
+   "issuer": "BMO Bank",
+   "agreement_date": "10/2026",
+   "kind": "minimum",
+   "means": "BMO caps any late payment or returned payment fee so it can never be higher than the minimum payment that was due.",
+   "url": "https://www.bmo.com/en-us/pdf/credit/standardcreditcards.pdf",
+   "quote": "The Late Payment and Returned Payment fees will not exceed the related Minimum Payment Due.",
+   "deferred": false
+  },
+  {
+   "n": 52,
+   "issuer": "Citizens Bank",
+   "agreement_date": "Rev 1/21",
+   "kind": "promo",
+   "means": "Balance transfers and their fees can come with special promotional rates or terms that become part of your card agreement.",
+   "url": "https://www.citizensbank.com/pdf/creditcards/Premier_Cash_Back_Plus_Agreement_Rates_and_Fees.pdf",
+   "quote": "Balance transfers and balance transfer transaction fees may also be subject to promotional, special or additional terms.",
+   "deferred": false
+  },
+  {
+   "n": 53,
+   "issuer": "Citizens Bank",
+   "agreement_date": "Rev 1/21",
+   "kind": "minimum",
+   "means": "When your statement balance is $30 or under, your minimum payment equals the entire balance due.",
+   "url": "https://www.citizensbank.com/pdf/creditcards/Premier_Cash_Back_Plus_Agreement_Rates_and_Fees.pdf",
+   "quote": "If your new balance is $30 or less, your minimum payment will be the new balance.",
+   "deferred": false
+  },
+  {
+   "n": 54,
+   "issuer": "Citizens Bank",
+   "agreement_date": "Rev 1/21",
+   "kind": "minimum",
+   "means": "Citizens Bank decides which balances receive the portion of your payment up to the minimum amount due.",
+   "url": "https://www.citizensbank.com/pdf/creditcards/Premier_Cash_Back_Plus_Agreement_Rates_and_Fees.pdf",
+   "quote": "Payments less than or equal to the minimum amount due will be applied in any order that we shall from time to time choose.",
+   "deferred": false
+  },
+  {
+   "n": 55,
+   "issuer": "Fifth Third Bank",
+   "agreement_date": "3/30/2018",
+   "kind": "promo",
+   "means": "Introductory or promotional APRs offered by Fifth Third Bank only last for a limited promotional window.",
+   "url": "https://www.53.com/content/dam/fifth-third/docs/legal/cards/consumerCreditCard-agreement.pdf",
+   "quote": "The period of time for which the introductory or promotional APR applies may be limited.",
+   "deferred": false
+  },
+  {
+   "n": 56,
+   "issuer": "Fifth Third Bank",
+   "agreement_date": "3/30/2018",
+   "kind": "minimum",
+   "means": "If your total statement balance is below $35, you must pay the full balance as your minimum payment.",
+   "url": "https://www.53.com/content/dam/fifth-third/docs/legal/cards/consumerCreditCard-agreement.pdf",
+   "quote": "Any New Balance less than $35 is payable in full.",
+   "deferred": false
+  },
+  {
+   "n": 57,
+   "issuer": "Fifth Third Bank",
+   "agreement_date": "3/30/2018",
+   "kind": "minimum",
+   "means": "Fifth Third Bank chooses how to allocate the portion of your payment up to the required minimum, which can go to lower-APR balances first.",
+   "url": "https://www.53.com/content/dam/fifth-third/docs/legal/cards/consumerCreditCard-agreement.pdf",
+   "quote": "We apply payments up to the Minimum Payment Due at our discretion.",
+   "deferred": false
+  },
+  {
+   "n": 58,
+   "issuer": "PenFed Credit Union",
+   "agreement_date": "April 2026",
+   "kind": "promo",
+   "means": "A promotional APR usually applies only to specific eligible transactions such as designated purchases or balance transfers during the offer window.",
+   "url": "https://www.penfed.org/content/dam/penfed/general/pdf/creditcardpdfs/credit-card-forms/1203.pdf",
+   "quote": "Generally, the promotional APR will only apply to select transactions (i.e. purchases or balance transfers) during the promotional period.",
+   "deferred": false
+  },
+  {
+   "n": 59,
+   "issuer": "PenFed Credit Union",
+   "agreement_date": "April 2026",
+   "kind": "minimum",
+   "means": "If your statement balance is $15 or less, your minimum payment is simply that entire balance.",
+   "url": "https://www.penfed.org/content/dam/penfed/general/pdf/creditcardpdfs/credit-card-forms/1203.pdf",
+   "quote": "If the new balance does not exceed $15, only the new balance total is due and is shown as the minimum payment due.",
+   "deferred": false
+  },
+  {
+   "n": 60,
+   "issuer": "PenFed Credit Union",
+   "agreement_date": "April 2026",
+   "kind": "minimum",
+   "means": "Any amount paid over the monthly minimum goes to your highest-interest balance first and cascades downward by APR until exhausted.",
+   "url": "https://www.penfed.org/content/dam/penfed/general/pdf/creditcardpdfs/credit-card-forms/1203.pdf",
+   "quote": "Payments in excess of the minimum monthly payment will be applied first to the card balance bearing the highest rate of interest, then to each successive balance bearing the next highest rate of interest until the payment is exhausted.",
+   "deferred": false
+  }
+ ]
+}

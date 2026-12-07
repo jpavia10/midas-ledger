@@ -1,0 +1,366 @@
+{
+ "from": "midas_gemini_statement-lines_20261123-1107.json (Gemini, MID-GEM-14, scored 10)",
+ "deferred": "Claude's reading (2026-12-07), as above; row 1 is a column header ('Deferred Interest Charges') that only deferred-interest accounts carry, counted as deferred",
+ "rows": [
+  {
+   "n": 1,
+   "issuer": "Synchrony Bank",
+   "line": "Promotional Purchase Summary: Purchase Date | Purchase Amount/Special Terms | Deferred Interest Charges | Promotional Balance | Expiration Date",
+   "kind": "promo",
+   "url": "https://www.synchrony.com/consumer-resources/deferred-interest",
+   "quote": "Purchase Date Purchase Amount/Special Terms Deferred Interest Charges Promotional Balance Expiration Date 02/05/2018 $1,441.51/No Interest With Min Pay $0.00 $1,363.87 01/31/2019",
+   "deferred": true
+  },
+  {
+   "n": 2,
+   "issuer": "Synchrony Bank",
+   "line": "DEFERRED INTEREST PROMOTIONS:To avoid paying Accrued Interest Charges you must pay the appliable Promotional Balance in full by the Expiration Date.",
+   "kind": "deferred",
+   "url": "https://www.synchrony.com/consumer-resources/deferred-interest",
+   "quote": "DEFERRED INTEREST PROMOTIONS:To avoid paying Accrued Interest Charges you must pay the appliable Promotional Balance in full by the Expiration Date.",
+   "deferred": true
+  },
+  {
+   "n": 3,
+   "issuer": "Synchrony Bank",
+   "line": "NO INTEREST PROMOTIONS:No interest will be assessed on the promotional balance during the promotional period.",
+   "kind": "promo",
+   "url": "https://www.synchrony.com/consumer-resources/deferred-interest",
+   "quote": "NO INTEREST PROMOTIONS:No interest will be assessed on the promotional balance during the promotional period.",
+   "deferred": false
+  },
+  {
+   "n": 4,
+   "issuer": "Synchrony Bank",
+   "line": "FIXED PAY/REDUCED APR PROMOTIONS:Interest at a reduced rate will be assessed on the Promotional Balance and fixed payments will be required.",
+   "kind": "promo",
+   "url": "https://www.synchrony.com/consumer-resources/deferred-interest",
+   "quote": "FIXED PAY/REDUCED APR PROMOTIONS:Interest at a reduced rate will be assessed on the Promotional Balance and fixed payments will be required.",
+   "deferred": false
+  },
+  {
+   "n": 5,
+   "issuer": "Synchrony Bank",
+   "line": "EQUAL PAY/NO INTEREST PROMOTIONS:No interest will be assessed on the Promotional Balance and equal payments will be required.",
+   "kind": "promo",
+   "url": "https://www.synchrony.com/consumer-resources/deferred-interest",
+   "quote": "EQUAL PAY/NO INTEREST PROMOTIONS:No interest will be assessed on the Promotional Balance and equal payments will be required.",
+   "deferred": false
+  },
+  {
+   "n": 6,
+   "issuer": "Synchrony Bank",
+   "line": "No Interest With Min Pay 01/31/2019 0.00%(v) $0.00 $0.00",
+   "kind": "end date",
+   "url": "https://www.synchrony.com/consumer-resources/deferred-interest",
+   "quote": "Type of Balance Expiration Date Annual Percentage Rate Balance Subject to Interest Rate Interest Charge Regular Purchases N/A 24.15%(v) $1,136.92 $23.32 Cash Advances N/A 27.15%(v) $0.00 $0.00 No Interest With Min Pay 01/31/2019 0.00%(v) $0.00 $0.00",
+   "deferred": false
+  },
+  {
+   "n": 7,
+   "issuer": "Synchrony Bank",
+   "line": "NO INTEREST IF PAID IN FULL WITHIN 6, 12, 18 OR 24 MONTHS",
+   "kind": "deferred",
+   "url": "https://www.synchrony.com/consumer-resources/deferred-interest",
+   "quote": "NO INTEREST IF PAID IN FULL WITHIN 6, 12, 18 OR 24 MONTHS: Under each of these promotions, if the promotional balance is not paid in full within the prmotiona period, interest will be imposed from the date of purchase at a rate of 25.15%.",
+   "deferred": true
+  },
+  {
+   "n": 8,
+   "issuer": "Wells Fargo",
+   "line": "Special Term(s) Expiring",
+   "kind": "end date",
+   "url": "https://www.wellsfargo.com/retail-card-and-loan/retail-card/read-your-statement/",
+   "quote": "This is a warning message that appears one month before the promotion expires to pay the balance off in full before the expiration date. This box will display the special terms end date on every billing statement for the full duration of the promotion for your convenience.",
+   "deferred": false
+  },
+  {
+   "n": 9,
+   "issuer": "Wells Fargo",
+   "line": "Special Terms Calculation",
+   "kind": "deferred",
+   "url": "https://www.wellsfargo.com/retail-card-and-loan/retail-card/read-your-statement/",
+   "quote": "For example, if you have a No Interest if Paid in Full promotion, even though you're not paying interest on your promotional purchase balance during this period, interest is still accruing on that balance.",
+   "deferred": false
+  },
+  {
+   "n": 10,
+   "issuer": "Wells Fargo",
+   "line": "Special Terms End Date",
+   "kind": "end date",
+   "url": "https://www.wellsfargo.com/retail-card-and-loan/retail-card/read-your-statement/",
+   "quote": "Special Terms End Date – Important date to remember! You will be required to pay your full balance plus the interest accrued if you fail to pay off the balance in full before the end of the promotional period.",
+   "deferred": false
+  },
+  {
+   "n": 11,
+   "issuer": "Wells Fargo",
+   "line": "Deferred Interest Charge",
+   "kind": "accrued interest",
+   "url": "https://www.wellsfargo.com/retail-card-and-loan/retail-card/read-your-statement/",
+   "quote": "Deferred Interest Charge – This is the amount of interest that has accrued for No Interest if Paid in Full balances from the original purchase date to this billing cycle.",
+   "deferred": true
+  },
+  {
+   "n": 12,
+   "issuer": "Wells Fargo",
+   "line": "No Interest if Paid in Full",
+   "kind": "deferred",
+   "url": "https://www.wellsfargo.com/retail-card-and-loan/retail-card/read-your-statement/",
+   "quote": "If you don't pay off your No Interest if Paid in Full balance(s) in full by the Special Terms End Date(s), you will be responsible paying for the full balance plus the deferred interest (the interest that has been accruing since the date of purchase).",
+   "deferred": true
+  },
+  {
+   "n": 13,
+   "issuer": "CareCredit (Synchrony Bank)",
+   "line": "Promotional Expiration Notification",
+   "kind": "end date",
+   "url": "https://www.carecredit.com/howcarecreditworks/existing/",
+   "quote": "Deferred Interest promotion expiration date and warning to pay the balance off in full before that date.",
+   "deferred": false
+  },
+  {
+   "n": 14,
+   "issuer": "CareCredit (Synchrony Bank)",
+   "line": "Promotional Expiration Date",
+   "kind": "end date",
+   "url": "https://www.carecredit.com/howcarecreditworks/existing/",
+   "quote": "If you have a Deferred Interest/No Interest If Paid in Full promotional purchase balance: Be sure to pay the entire applicable Promotional Balance by the Promotional Expiration Date and you will not be charged interest.",
+   "deferred": false
+  },
+  {
+   "n": 15,
+   "issuer": "CareCredit (Synchrony Bank)",
+   "line": "Promotional payoff amounts reminder on Payment Coupon",
+   "kind": "deferred",
+   "url": "https://www.carecredit.com/howcarecreditworks/existing/",
+   "quote": "NOTE: A reminder of promotional payoff amounts for Deferred Interest promotions will appear on the Payment Coupon two months before your promotion(s) expire.",
+   "deferred": false
+  },
+  {
+   "n": 16,
+   "issuer": "PayPal Credit (Synchrony Bank)",
+   "line": "No Interest if Paid in Full in 6 Months",
+   "kind": "deferred",
+   "url": "https://www.paypal.com/us/digital-wallet/ppcterms",
+   "quote": "For each deferred interest purchase, if the deferred interest purchase balance is not paid in full within the promotional period, interest will be imposed from the date of purchase at the variable purchase APR that applies to your account when the deferred interest purchase is made.",
+   "deferred": true
+  },
+  {
+   "n": 17,
+   "issuer": "PayPal Credit (Synchrony Bank)",
+   "line": "No Payments + No Interest if paid in full purchase",
+   "kind": "end date",
+   "url": "https://www.paypal.com/us/digital-wallet/ppcterms",
+   "quote": "There is no payment due for a “No Payments + No Interest if paid in full purchase” prior to its expiration date.",
+   "deferred": true
+  },
+  {
+   "n": 18,
+   "issuer": "Chase",
+   "line": "Interest saving balance",
+   "kind": "promo",
+   "url": "https://www.chase.com/personal/credit-cards/chasepayovertime/faqs/after-purchase",
+   "quote": "Once you set up a plan, you'll see a payment amount option called \"Interest saving balance.\" When you choose this option, you'll still avoid interest on new purchases from your current billing cycle and you won't pay off your entire Pay Over Time plan balance earlier than intended.",
+   "deferred": false
+  },
+  {
+   "n": 19,
+   "issuer": "Chase",
+   "line": "Chase Pay Over Time Fee (formerly My Chase Plan Fee)",
+   "kind": "promo",
+   "url": "https://www.chase.com/content/feed/public/creditcards/cma/Chase/COL00094.pdf",
+   "quote": "Chase Pay Over Time plan balances that have a Chase Pay Over Time Fee will not be subject to interest after plan activation.",
+   "deferred": false
+  },
+  {
+   "n": 20,
+   "issuer": "Chase",
+   "line": "Flexible Financing Offers",
+   "kind": "promo",
+   "url": "https://www.chase.com/content/feed/public/creditcards/cma/Chase/COL00094.pdf",
+   "quote": "When you take advantage of Flexible Financing Offers, like those available with My Chase Loan and Chase Pay Over Time, you can pay those balances over time based on their offer terms and still avoid additional interest charges on new purchases.",
+   "deferred": false
+  },
+  {
+   "n": 21,
+   "issuer": "Citi",
+   "line": "Adjusted New Balance",
+   "kind": "promo",
+   "url": "https://www.citi.com/CRD/PDF/CMA/cardAgreement/CMA_PID90.pdf",
+   "quote": "Adjusted New Balance – Your New Balance less any Citi Flex Plan balance.",
+   "deferred": false
+  },
+  {
+   "n": 22,
+   "issuer": "Citi",
+   "line": "Citi Flex Plan statement balance",
+   "kind": "promo",
+   "url": "https://www.citi.com/CRD/PDF/CMA/cardAgreement/CMA_PID90.pdf",
+   "quote": "Citi Flex Plan statement balance in sample Billing Period: $4,090",
+   "deferred": false
+  },
+  {
+   "n": 23,
+   "issuer": "Citi",
+   "line": "Citi Flex Plan Payment Amount",
+   "kind": "promo",
+   "url": "https://www.citi.com/CRD/PDF/CMA/cardAgreement/CMA_PID90.pdf",
+   "quote": "The Minimum Payment Due will include any amount due on a Citi Flex Plan balance each Billing Period (the “Citi Flex Plan Payment Amount” ).",
+   "deferred": false
+  },
+  {
+   "n": 24,
+   "issuer": "Citi",
+   "line": "Balance Transfer promotional APR: 0.00%",
+   "kind": "end date",
+   "url": "https://www.citi.com/CRD/PDF/CMA/cardAgreement/CMA_PID90.pdf",
+   "quote": "Balance Transfer promotional APR: 0.00% (increases to standard Purchase APR of 19.99% after the promotion period ends in the next Billing Period)",
+   "deferred": false
+  },
+  {
+   "n": 25,
+   "issuer": "Best Buy (Citibank, N.A.)",
+   "line": "Interest Accrues from Date of Purchase if Not Paid in Full",
+   "kind": "accrued interest",
+   "url": "https://www.bestbuy.com/site/financing-rewards/learn-about-best-buy-financing/pcmcat1476112234971.c?id=pcmcat1476112234971",
+   "quote": "Interest Accrues from Date of Purchase if Not Paid in Full",
+   "deferred": true
+  },
+  {
+   "n": 26,
+   "issuer": "Best Buy (Citibank, N.A.)",
+   "line": "$607 Accrued interest during promotional period",
+   "kind": "accrued interest",
+   "url": "https://www.bestbuy.com/site/financing-rewards/learn-about-best-buy-financing/pcmcat1476112234971.c?id=pcmcat1476112234971",
+   "quote": "$607 Accrued interest during promotional period",
+   "deferred": true
+  },
+  {
+   "n": 27,
+   "issuer": "Best Buy (Citibank, N.A.)",
+   "line": "Reduced Interest Plan",
+   "kind": "promo",
+   "url": "https://www.bestbuy.com/site/financing-rewards/learn-about-best-buy-financing/pcmcat1476112234971.c?id=pcmcat1476112234971",
+   "quote": "Your monthly credit card statement will also show detailed information about your financing plans, including the remaining balance and when the promotional financing period ends.",
+   "deferred": false
+  },
+  {
+   "n": 28,
+   "issuer": "The Home Depot (Citibank, N.A.)",
+   "line": "deferred interest promotional balance",
+   "kind": "deferred",
+   "url": "https://www.homedepot.com/c/general_credit_center_faqs",
+   "quote": "If you wish to avoid interest charges on a deferred interest promotional balance, the entire outstanding promotional balance must be paid in full by the promotion's expiration date.",
+   "deferred": true
+  },
+  {
+   "n": 29,
+   "issuer": "The Home Depot (Citibank, N.A.)",
+   "line": "expiring deferred interest promotional balance",
+   "kind": "end date",
+   "url": "https://www.homedepot.com/c/general_credit_center_faqs",
+   "quote": "However, when you have a deferred interest promotion on your account that is expiring within the next 2-3 billing cycles, Citi will apply your payment first to the Minimum Payment Due and then to the expiring deferred interest promotional balance before other balances.",
+   "deferred": true
+  },
+  {
+   "n": 30,
+   "issuer": "American Express",
+   "line": "Adjusted Balance",
+   "kind": "promo",
+   "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/plan-it/faq/",
+   "quote": "You'll see an Adjusted Balance on your account whenever you have active plans. Any amount you pay above your Adjusted Balance will be applied towards your remaining plan balance.",
+   "deferred": false
+  },
+  {
+   "n": 31,
+   "issuer": "American Express",
+   "line": "Plan Balance Details",
+   "kind": "promo",
+   "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/plan-it/faq/",
+   "quote": "On your monthly billing statement, you can see a list of your current plans in the “Plan Balance Details” section.",
+   "deferred": false
+  },
+  {
+   "n": 32,
+   "issuer": "American Express",
+   "line": "Plan Payment Due",
+   "kind": "promo",
+   "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/plan-it/faq/",
+   "quote": "The monthly Plan Payment Due, which is the total of your monthly plan payments on all plans, is automatically included in the Minimum Payment Due each month.",
+   "deferred": false
+  },
+  {
+   "n": 33,
+   "issuer": "Capital One",
+   "line": "Interest Saver Payment",
+   "kind": "promo",
+   "url": "https://www.capitalone.com/learn-grow/money-management/interest-saver-payments/",
+   "quote": "Your Interest Saver Payment amount is the minimum payment plus the difference between your new balance and the promotional balance.",
+   "deferred": false
+  },
+  {
+   "n": 34,
+   "issuer": "Capital One",
+   "line": "Same As Cash / Monthly Payment Credit Plan",
+   "kind": "deferred",
+   "url": "https://ecm.capitalone.com/work1/Partnerships/assets/pdfs/saks/saks.email_disclosures_20170401.pdf",
+   "quote": "(2) Same As Cash / Monthly Payment Credit Plan - With this plan, there are no Interest Charges on your purchase if you repay the full cash price of the purchase before the promotional expiration date shown on your Statement.",
+   "deferred": true
+  },
+  {
+   "n": 35,
+   "issuer": "Capital One",
+   "line": "Waived Interest Charge Credit Plan",
+   "kind": "promo",
+   "url": "https://ecm.capitalone.com/work1/Partnerships/assets/pdfs/saks/saks.email_disclosures_20170401.pdf",
+   "quote": "(1) Waived Interest Charge Credit Plan – With this plan, there are no Interest Charges on your purchase for a specified period.",
+   "deferred": false
+  },
+  {
+   "n": 36,
+   "issuer": "U.S. Bank",
+   "line": "Plan Adjusted Balance",
+   "kind": "promo",
+   "url": "https://www.usbank.com/credit-cards/buy-now-pay-later-extendpay.html",
+   "quote": "If you have an ExtendPay balance, the Plan Adjusted Balance is the amount you must pay on your Account each month to avoid paying interest on new purchases. It includes your monthly ExtendPay payment due plus the non-ExtendPay portion of your remaining statement balance.",
+   "deferred": false
+  },
+  {
+   "n": 37,
+   "issuer": "U.S. Bank",
+   "line": "ExtendPay Plan",
+   "kind": "end date",
+   "url": "https://www.usbank.com/credit-cards/buy-now-pay-later-extendpay.html",
+   "quote": "Any unpaid balance remaining on an ExtendPay Plan after the chosen pay-back period will be subject to the APR and minimum payment calculation for purchases outlined in the Cardmember Agreement.",
+   "deferred": false
+  },
+  {
+   "n": 38,
+   "issuer": "Bread Financial (Comenity Capital Bank)",
+   "line": "Deferred Interest Credit Plan",
+   "kind": "deferred",
+   "url": "https://d.comenity.net/ac/truevalue/public/credit-card-agreement",
+   "quote": "Deferred Interest Credit Plan: Interest accrues on plan balances from the transaction date. We do not impose that interest if you pay the balance in full by the end of the promotional period.",
+   "deferred": true
+  },
+  {
+   "n": 39,
+   "issuer": "Bread Financial (Comenity Capital Bank)",
+   "line": "Waived Interest Credit Plan",
+   "kind": "promo",
+   "url": "https://d.comenity.net/ac/truevalue/public/credit-card-agreement",
+   "quote": "Waived Interest Credit Plan: We do not impose interest on plan balances during the promotional period. After the promotional period, any remaining balance is added to the regular purchase balance and is subject to interest at the then-current rate for regular purchases.",
+   "deferred": false
+  },
+  {
+   "n": 40,
+   "issuer": "CFPB (Regulation Z Model Clause G-18(H))",
+   "line": "You must pay your promotional balance in full by [date] to avoid paying accrued interest charges.",
+   "kind": "end date",
+   "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/g/",
+   "quote": "[You must pay your promotional balance in full by [date] to avoid paying accrued interest charges.]",
+   "deferred": true
+  }
+ ]
+}

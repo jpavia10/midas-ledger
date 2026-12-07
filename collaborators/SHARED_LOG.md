@@ -2,6 +2,10 @@
 
 Newest first. Every contributor (Claude and every AI) adds a dated 2-3 line entry after a change.
 
+### [2026-12-07] Claude: the parser read 100 real issuer wordings (State Board t-midas-clauses and t-midas-lines); report only
+- Gemini's 60 card-agreement clauses (MID-GEM-13, Muse 15/15) and 40 statement lines (MID-GEM-14) through `parse_terms` as pasted terms: no wording became a false number and the negations hold, but deferred interest is flagged only on the words "deferred interest": 11 other wordings of the trap (No Interest if Paid in Full, Same As Cash, interest from the purchase date) are missed.
+- Parser unchanged (protected). `test/test_clause_corpus.py` + the two data files hold the 11 as KNOWN_GAPS; `docs/parser/2026-12-07-clause-test.md` has the fix, tried on a copy (all 11 right, nothing else moves), waiting for Joseph's OK.
+
 ### [2026-12-07] Claude: homework back above the minimum (Gemini 3, Muse 2); MID-MUS-04 closed
 - MID-MUS-04 (Muse's second read of Gemini's 60-clause corpus) closed at 10/10: 15 of 15 hold. New: MID-GEM-17 (12 Reg Z rows from the regulation text), MID-GEM-18 (the newest CFPB-filed agreement for each of the 25 issuers), MID-MUS-05 (second read of the rules tab, 12 rows), MID-MUS-06 (second read of MID-GEM-15 when it lands).
 

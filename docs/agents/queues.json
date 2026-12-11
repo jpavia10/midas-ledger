@@ -1499,6 +1499,48 @@
      "rejected_if": [
       "a verdict without the page's own words"
      ]
+    },
+    {
+     "id": "MID-MUS-07",
+     "title": "Midas Ledger: the signature-experience brief Carbon will build from",
+     "state": "now",
+     "added": "2026-12-11",
+     "due": "2026-12-18",
+     "why": "The evolution commission (section XVIII): each pillar a recognizable signature experience, not differently colored dashboard cards. Joseph, 11 Dec 2026: Muse is idle with plenty of tokens; full effort in peak season.",
+     "unlocks": "The best briefs become Carbon's build tasks; Midas Ledger's becomes its signature view if Joseph approves.",
+     "inputs": [
+      "https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/SIGNATURE-BRIEFS.md (the eight sections, the commission's principles)",
+      "https://jpavia10.github.io/midas-ledger/",
+      "https://github.com/jpavia10/midas-ledger",
+      "https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/AI_START_HERE.md"
+     ],
+     "steps": [
+      "Use Midas Ledger on a phone for ten minutes, then read its pillar.json and code: what it truly holds (collections: see pillar.json).",
+      "Write the brief in SIGNATURE-BRIEFS.md's eight sections, grounded in that data and in the creative territory the commission names for it, if any.",
+      "Cut anything you could say of any pillar. Midas is protected: no real figure, describe shapes not amounts."
+     ],
+     "deliver": {
+      "file": "midas_muse_signature-brief_{YYYYMMDD-HHMM}.md",
+      "folder": "Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/",
+      "shape": "Markdown, the eight sections of SIGNATURE-BRIEFS.md in order"
+     },
+     "count": 1,
+     "self_check": [
+      "Every field you name exists in the pillar's records today.",
+      "Each of the eight sections is there and specific to this pillar.",
+      "The two common tasks are counted in taps, now and after."
+     ],
+     "done_when": "A brief Claude can hand to Carbon without a question.",
+     "checks": [
+      "Claude checks every named field against the pillar's records and the live page."
+     ],
+     "rejected_if": [
+      "generic advice or a feature list",
+      "data the pillar does not have",
+      "a desktop-first layout",
+      "another pillar's brief with the names changed",
+      "files saved anywhere but the folder named here"
+     ]
     }
    ]
   },
@@ -1536,6 +1578,180 @@
       "a file saved anywhere but the folder named here, or under another name"
      ],
      "review": "Parked 2026-11-23 (Claude): Joseph relies on Gemini from now on."
+    },
+    {
+     "id": "MID-GPT-02",
+     "title": "Midas Ledger: find real defects in its code, each one proven (6 confirmed)",
+     "state": "now",
+     "added": "2026-12-11",
+     "due": "2026-12-18",
+     "why": "Joseph, 11 Dec 2026: ChatGPT is live and is to be challenged; the evolution commission puts reliability before new surface. Every defect you prove is fixed on main with your test.",
+     "unlocks": "A fix in Midas Ledger for every defect you prove, each with a regression test credited to you in the shared log.",
+     "inputs": [
+      "https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/DEFECT-HUNT.md (the standard: what counts, how to prove it, the file)",
+      "https://github.com/jpavia10/midas-ledger (the whole repo, main)",
+      "https://jpavia10.github.io/midas-ledger/ (the live page)",
+      "https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/RECORDS.md",
+      "https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/AI_START_HERE.md"
+     ],
+     "steps": [
+      "Read DEFECT-HUNT.md, then the page and every script it loads, in order, and its pillar.json. Note the commit sha you read.",
+      "Hunt in Midas Ledger's own code (record collections: none declared). Start where the owner's data is written: saves, imports, merges, undo, migrations of an old saved shape, then dates and sums, then links and hand-offs to other pillars.",
+      "Midas is protected: report only. Never write, quote or invent a real figure; its parser changes only with Joseph's OK, so a parser defect is reported, never patched.",
+      "Prove each defect with a node test that fails on the baseline for exactly that reason, or numbered steps on the live page from a stated start; follow your own steps once more before writing them down.",
+      "Rank by harm. Leave out anything you did not reproduce."
+     ],
+     "deliver": {
+      "file": "midas_chatgpt_defects_{YYYYMMDD-HHMM}.json (+ midas_chatgpt_defects-tests_{YYYYMMDD-HHMM}.zip when you wrote tests)",
+      "folder": "Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/",
+      "shape": "{\"baseline\": sha, \"findings\": [one object per defect, the fields below]} (DEFECT-HUNT.md)"
+     },
+     "count": 6,
+     "fields": [
+      {
+       "name": "n",
+       "type": "number",
+       "rule": "1, 2, 3 ... in order of harm"
+      },
+      {
+       "name": "file_line",
+       "type": "text",
+       "rule": "where it is, e.g. pillars/x/app.js:123"
+      },
+      {
+       "name": "category",
+       "type": "text",
+       "rule": "data-loss, wrong-value, broken-link, privacy, crash, offline, phone, access or perf"
+      },
+      {
+       "name": "severity",
+       "type": "text",
+       "rule": "high, medium or low (DEFECT-HUNT.md)"
+      },
+      {
+       "name": "what_happens",
+       "type": "text",
+       "rule": "what the page or code does"
+      },
+      {
+       "name": "should_happen",
+       "type": "text",
+       "rule": "what it should do"
+      },
+      {
+       "name": "proof",
+       "type": "text",
+       "rule": "test or steps"
+      },
+      {
+       "name": "proof_detail",
+       "type": "text",
+       "rule": "the test file and title, or the numbered steps from a stated start"
+      },
+      {
+       "name": "fix",
+       "type": "text",
+       "rule": "one or two sentences"
+      }
+     ],
+     "self_check": [
+      "Every test fails on the baseline for the reason its row states, and you ran it.",
+      "Every step list starts from a stated state and you followed it yourself.",
+      "No real personal data anywhere; no real figure at all."
+     ],
+     "done_when": "6 findings that Claude reproduces on the baseline you name.",
+     "checks": [
+      "Claude runs every test and follows every step list on that baseline."
+     ],
+     "rejected_if": [
+      "fewer than 4 findings reproduce",
+      "a finding that is style, naming, an opinion or a missing feature",
+      "a test that fails for another reason than the one stated",
+      "a change to any file other than the test files",
+      "real personal data, or any real figure",
+      "files saved anywhere but the folder named here"
+     ]
+    },
+    {
+     "id": "MID-GPT-03",
+     "title": "Midas Ledger: phone walk-through, 10 findings with exact steps",
+     "state": "now",
+     "added": "2026-12-11",
+     "due": "2026-12-18",
+     "why": "The evolution commission: 'My phone is a primary device. A sophisticated desktop experience that is frustrating on mobile is incomplete.' Joseph, 11 Dec 2026: ChatGPT is live, full effort.",
+     "unlocks": "Every finding that reproduces is fixed in Midas Ledger.",
+     "inputs": [
+      "https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/PHONE-WALK.md (the script, the file, how it is checked)",
+      "https://jpavia10.github.io/midas-ledger/",
+      "https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/AI_START_HERE.md"
+     ],
+     "steps": [
+      "Follow PHONE-WALK.md at 390 x 844: a fresh visit first, then again after filling every form with realistic made-up data.",
+      "Use every tab, section, button and form (normal, empty, very long and odd values), the back gesture after each step, one rotation, and a reload with the network off.",
+      "Write down only what you saw break, lose input, mislead, overflow, hide off screen, need hover, jump while loading or leave you stuck, with the steps to see it again."
+     ],
+     "deliver": {
+      "file": "midas_chatgpt_phone-walk_{YYYYMMDD-HHMM}.json",
+      "folder": "Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/",
+      "shape": "JSON array, one object per finding, the fields below (PHONE-WALK.md)"
+     },
+     "count": 10,
+     "fields": [
+      {
+       "name": "n",
+       "type": "number",
+       "rule": "1, 2, 3 ..."
+      },
+      {
+       "name": "where",
+       "type": "text",
+       "rule": "Section > control"
+      },
+      {
+       "name": "device",
+       "type": "text",
+       "rule": "browser and size"
+      },
+      {
+       "name": "steps",
+       "type": "text",
+       "rule": "numbered, from the starting state"
+      },
+      {
+       "name": "what_happens",
+       "type": "text",
+       "rule": "what you saw"
+      },
+      {
+       "name": "should_happen",
+       "type": "text",
+       "rule": "what should happen"
+      },
+      {
+       "name": "severity",
+       "type": "text",
+       "rule": "high, medium or low"
+      },
+      {
+       "name": "screenshot",
+       "type": "text",
+       "rule": "file name beside it, or empty"
+      }
+     ],
+     "self_check": [
+      "You followed every finding's steps a second time and saw it again.",
+      "Nothing about desktop only, taste or wording."
+     ],
+     "done_when": "10 findings, 6 of them reproduced by Claude at 390 px.",
+     "checks": [
+      "Claude repeats 6 findings at random at 390 px."
+     ],
+     "rejected_if": [
+      "fewer than 4 of the 6 reproduce",
+      "taste, wording or desktop-only findings",
+      "real personal data or any real figure",
+      "files saved anywhere but the folder named here"
+     ]
     }
    ]
   },

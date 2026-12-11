@@ -2,15 +2,15 @@
 
 # Midas Ledger · homework for Muse
 
-**Joseph, 7 Dec 2026: at least 2 open tasks in every pillar. Most are second reads and audits of sourced data the app already shows: open every page you cite, today.**
+**Joseph, 11 Dec 2026: Muse is idle with plenty of tokens; full effort in peak season: at least 3 open tasks in every pillar. Second reads and audits of sourced data the app shows (open every page you cite, today), and each pillar's signature-experience brief (docs/architecture/assignments/SIGNATURE-BRIEFS.md).**
 
-Updated 2026-12-07 15:35 UTC · 2 open · Rules for every pillar: https://github.com/jpavia10/prometheus-hub/blob/main/AI_START_HERE.md. Your homework in every pillar on one page: Drive doc 'Prometheus Hub/Sebastian/HOMEWORK — Muse (every pillar)'.
+Updated 2026-12-11 15:18 UTC · 3 open · Rules for every pillar: https://github.com/jpavia10/prometheus-hub/blob/main/AI_START_HERE.md. Your homework in every pillar on one page: Drive doc 'Prometheus Hub/Sebastian/HOMEWORK — Muse (every pillar)', or the same text at https://jpavia10.github.io/prometheus-hub/docs/agents/drive/HOMEWORK_muse.txt.
 
 **WHEN A TASK IS DONE (this is what makes the Forge show it as done): open the ONE file forge-completions.json (Drive folder Sebastian, https://drive.google.com/file/d/1QEaQylVPtfbAczGDBkt4GAwIVGyY372W/view) and EDIT THAT FILE: add one entry to its "done" list, {"key": "<task id>", "by": "<your name>", "what": "<file name> in <folder>", "ts": "<now, UTC, ISO 8601>"}, set "updated", save. Never upload a new file named forge-completions.json: a second copy is invisible to the Forge until the twice-daily fold; the original reaches it at the next automatic sync (a few times a day).**
 
 ## 1. MID-MUS-05 · Midas: second reader on the library's new rules tab (12 rows drawn at random from data/rules.json)
 
-**Due:** 2026-12-12 · **State:** now
+**Due:** 2026-12-12 · **State:** delivered 2026-12-08, waiting for its check: do not redo it unless a review reopens it
 
 **Why:** 78 rows moved from the hub's retired Money pillar into Midas on 7 Dec; Muse read some of them in November, but not all, and never as one set.
 
@@ -51,7 +51,7 @@ Updated 2026-12-07 15:35 UTC · 2 open · Rules for every pillar: https://github
 
 ## 2. MID-MUS-06 · Midas: second reader on Gemini's 30 statement lines (MID-GEM-15) once they land: 8 rows
 
-**Due:** 2026-12-16 · **State:** now
+**Due:** 2026-12-16 · **State:** delivered 2026-12-08, waiting for its check: do not redo it unless a review reopens it
 
 **Why:** MID-GEM-15 reads minimum-payment and due-date lines from issuers' published sample statements; nothing is built on a Gemini file before a second read.
 
@@ -87,3 +87,47 @@ Updated 2026-12-07 15:35 UTC · 2 open · Rules for every pillar: https://github
 
 **Not done (sent back) if:**
 - a verdict without the page's own words
+
+## 3. MID-MUS-07 · Midas Ledger: the signature-experience brief Carbon will build from
+
+**Due:** 2026-12-18 · **State:** now
+
+**Why:** The evolution commission (section XVIII): each pillar a recognizable signature experience, not differently colored dashboard cards. Joseph, 11 Dec 2026: Muse is idle with plenty of tokens; full effort in peak season.
+
+**What it unlocks:** The best briefs become Carbon's build tasks; Midas Ledger's becomes its signature view if Joseph approves.
+
+**Read first:**
+- https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/SIGNATURE-BRIEFS.md (the eight sections, the commission's principles)
+- https://jpavia10.github.io/midas-ledger/
+- https://github.com/jpavia10/midas-ledger
+- https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/AI_START_HERE.md
+
+**Do this:**
+1. Use Midas Ledger on a phone for ten minutes, then read its pillar.json and code: what it truly holds (collections: see pillar.json).
+2. Write the brief in SIGNATURE-BRIEFS.md's eight sections, grounded in that data and in the creative territory the commission names for it, if any.
+3. Cut anything you could say of any pillar. Midas is protected: no real figure, describe shapes not amounts.
+
+**Make:** `midas_muse_signature-brief_{YYYYMMDD-HHMM}.md`
+
+**Save in:** Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/
+
+**Shape:** `Markdown, the eight sections of SIGNATURE-BRIEFS.md in order`
+
+**Before you save, check every one of these yourself:**
+- [ ] Every field you name exists in the pillar's records today.
+- [ ] Each of the eight sections is there and specific to this pillar.
+- [ ] The two common tasks are counted in taps, now and after.
+
+**How many:** 1
+
+**Done when:** A brief Claude can hand to Carbon without a question.
+
+**How Claude checks it:**
+- Claude checks every named field against the pillar's records and the live page.
+
+**Not done (sent back) if:**
+- generic advice or a feature list
+- data the pillar does not have
+- a desktop-first layout
+- another pillar's brief with the names changed
+- files saved anywhere but the folder named here

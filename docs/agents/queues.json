@@ -1138,6 +1138,7 @@
      "title": "Give every debt in the book its APR, minimum, due day, limit and promo end",
      "state": "now",
      "due": "2026-11-09",
+     "class": "E",
      "why": "The new Debt screen plans the way out: it needs, for every card and loan, the numbers the bank shows. Without them it can only show balances.",
      "inputs": [
       "https://raw.githubusercontent.com/jpavia10/midas-ledger/main/README.md",
@@ -1170,6 +1171,7 @@
      "title": "A fresh book every Monday by noon PT",
      "state": "now",
      "due": "2026-11-09",
+     "class": "E",
      "why": "A ledger more than a week old makes every number on the screen a guess.",
      "inputs": [
       "the 4 Plaid accounts",
@@ -1426,6 +1428,7 @@
      "id": "MID-MUS-05",
      "title": "Midas: second reader on the library's new rules tab (12 rows drawn at random from data/rules.json)",
      "due": "2026-12-12",
+     "class": "L",
      "why": "78 rows moved from the hub's retired Money pillar into Midas on 7 Dec; Muse read some of them in November, but not all, and never as one set.",
      "unlocks": "Rows that fail come out of the tab or go back to Gemini to fix.",
      "inputs": [
@@ -1481,6 +1484,7 @@
      "id": "MID-MUS-06",
      "title": "Midas: second reader on Gemini's 30 statement lines (MID-GEM-15) once they land: 8 rows",
      "due": "2026-12-16",
+     "class": "L",
      "why": "MID-GEM-15 reads minimum-payment and due-date lines from issuers' published sample statements; nothing is built on a Gemini file before a second read.",
      "unlocks": "The lines that hold go into the library's minimum-payment trap.",
      "inputs": [
@@ -1534,6 +1538,7 @@
      "state": "now",
      "added": "2026-12-11",
      "due": "2026-12-18",
+     "class": "X",
      "why": "The evolution commission (section XVIII): each pillar a recognizable signature experience, not differently colored dashboard cards. Joseph, 11 Dec 2026: Muse is idle with plenty of tokens; full effort in peak season.",
      "unlocks": "The best briefs become Carbon's build tasks; Midas Ledger's becomes its signature view if Joseph approves.",
      "inputs": [
@@ -1613,6 +1618,7 @@
      "state": "now",
      "added": "2026-12-11",
      "due": "2026-12-18",
+     "class": "E",
      "why": "Joseph, 11 Dec 2026: ChatGPT is live and is to be challenged; the evolution commission puts reliability before new surface. Every defect you prove is fixed on main with your test.",
      "unlocks": "A fix in Midas Ledger for every defect you prove, each with a regression test credited to you in the shared log.",
      "inputs": [

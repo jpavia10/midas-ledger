@@ -2,9 +2,9 @@
 
 # Midas Ledger · homework for ChatGPT
 
-**LIVE (Joseph, 11 Dec 2026: 'ChatGPT is live now ... It can do a lot more than we are utilizing'): at least 2 open tasks in every pillar, and the hardest engineering in the hub: proven defect hunts, phone walk-throughs, and packages with interfaces and acceptance tests (docs/architecture/assignments/). Each brief names its baseline; meet every acceptance point.**
+**DESIGN FIRST (Joseph, 12 Dec 2026; docs/strategy/DESIGN-FIRST.md): no quota and no floor; a few substantial commissions instead. Work you already delivered keeps its credit. Architecture, critical review, usability evaluation and challenging design decisions (docs/architecture/assignments/DESIGN-CRITIC-chatgpt.md); less repeated fact-checking.**
 
-Updated 2026-12-11 15:18 UTC · 2 open · Rules for every pillar: https://github.com/jpavia10/prometheus-hub/blob/main/AI_START_HERE.md. Your homework in every pillar on one page: Drive doc 'Prometheus Hub/ChatGPT/HOMEWORK — ChatGPT (every pillar)', or the same text at https://jpavia10.github.io/prometheus-hub/docs/agents/drive/HOMEWORK_chatgpt.txt.
+Updated 2026-12-12 15:41 UTC · 1 open · Rules for every pillar: https://github.com/jpavia10/prometheus-hub/blob/main/AI_START_HERE.md. Your homework in every pillar on one page: Drive doc 'Prometheus Hub/ChatGPT/HOMEWORK — ChatGPT (every pillar)', or the same text at https://jpavia10.github.io/prometheus-hub/docs/agents/drive/HOMEWORK_chatgpt.txt.
 
 **WHEN A TASK IS DONE (this is what makes the Forge show it as done): open the ONE file forge-completions.json (Drive folder Sebastian, https://drive.google.com/file/d/1QEaQylVPtfbAczGDBkt4GAwIVGyY372W/view) and EDIT THAT FILE: add one entry to its "done" list, {"key": "<task id>", "by": "<your name>", "what": "<file name> in <folder>", "ts": "<now, UTC, ISO 8601>"}, set "updated", save. Never upload a new file named forge-completions.json: a second copy is invisible to the Forge until the twice-daily fold; the original reaches it at the next automatic sync (a few times a day).**
 
@@ -65,55 +65,4 @@ Updated 2026-12-11 15:18 UTC · 2 open · Rules for every pillar: https://github
 - a test that fails for another reason than the one stated
 - a change to any file other than the test files
 - real personal data, or any real figure
-- files saved anywhere but the folder named here
-
-## 2. MID-GPT-03 · Midas Ledger: phone walk-through, 10 findings with exact steps
-
-**Due:** 2026-12-18 · **State:** now
-
-**Why:** The evolution commission: 'My phone is a primary device. A sophisticated desktop experience that is frustrating on mobile is incomplete.' Joseph, 11 Dec 2026: ChatGPT is live, full effort.
-
-**What it unlocks:** Every finding that reproduces is fixed in Midas Ledger.
-
-**Read first:**
-- https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/PHONE-WALK.md (the script, the file, how it is checked)
-- https://jpavia10.github.io/midas-ledger/
-- https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/AI_START_HERE.md
-
-**Do this:**
-1. Follow PHONE-WALK.md at 390 x 844: a fresh visit first, then again after filling every form with realistic made-up data.
-2. Use every tab, section, button and form (normal, empty, very long and odd values), the back gesture after each step, one rotation, and a reload with the network off.
-3. Write down only what you saw break, lose input, mislead, overflow, hide off screen, need hover, jump while loading or leave you stuck, with the steps to see it again.
-
-**Make:** `midas_chatgpt_phone-walk_{YYYYMMDD-HHMM}.json`
-
-**Save in:** Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/
-
-**Shape:** `JSON array, one object per finding, the fields below (PHONE-WALK.md)`
-
-**Every field, exactly:**
-- `n` (number): 1, 2, 3 ...
-- `where` (text): Section > control
-- `device` (text): browser and size
-- `steps` (text): numbered, from the starting state
-- `what_happens` (text): what you saw
-- `should_happen` (text): what should happen
-- `severity` (text): high, medium or low
-- `screenshot` (text): file name beside it, or empty
-
-**Before you save, check every one of these yourself:**
-- [ ] You followed every finding's steps a second time and saw it again.
-- [ ] Nothing about desktop only, taste or wording.
-
-**How many:** 10
-
-**Done when:** 10 findings, 6 of them reproduced by Claude at 390 px.
-
-**How Claude checks it:**
-- Claude repeats 6 findings at random at 390 px.
-
-**Not done (sent back) if:**
-- fewer than 4 of the 6 reproduce
-- taste, wording or desktop-only findings
-- real personal data or any real figure
 - files saved anywhere but the folder named here

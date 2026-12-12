@@ -1,6 +1,6 @@
 {
  "about": "Homework for this pillar, one list per AI (Claude writes it; tools/kit/render.py in jpavia10/prometheus-hub turns it into docs/agents/QUEUE_{ai}.md and the Drive docs). Every task says exactly what to read, what to make, how many, where to save it, how Claude checks it and what makes it not done. A task is done only when the file passes the checks, never because it was sent.",
- "updated": "2026-12-07",
+ "updated": "2026-12-12",
  "pillar": "midas",
  "agents": [
   {
@@ -773,7 +773,7 @@
      "review": "Scored 10/10 (#15)"
     },
     {
-     "state": "now",
+     "state": "suspended",
      "added": "2026-11-23",
      "why": "Your 40 promo lines became test material; the other half of a statement the parser reads is the minimum payment and due date block.",
      "unlocks": "Claude adds them to the parser's test material (the parser itself stays protected).",
@@ -844,10 +844,17 @@
      ],
      "id": "MID-GEM-15",
      "title": "Midas: 30 minimum-payment and payment-due lines from issuers' sample statements",
-     "due": "2026-12-06"
+     "due": "2026-12-06",
+     "suspended": {
+      "on": "2026-12-12",
+      "was": "now",
+      "class": "Low-value or redundant",
+      "why": "research without a demonstrated purpose (0% under the directive)",
+      "by": "owner directive 2026-12-12 (docs/strategy/DESIGN-FIRST.md): suspended, not deleted; any delivery already made still counts"
+     }
     },
     {
-     "state": "now",
+     "state": "suspended",
      "added": "2026-11-24",
      "why": "Your tax-limits packet got every 2026 headline figure right, including California's $5,900. The book needs the whole tables to compute a year: every bracket, the capital-gains thresholds, AMT, the credits that phase out, and California's schedules for 2027 once FTB posts them.",
      "unlocks": "Midas computes the household's 2026 tax and projects 2027 from official tables alone.",
@@ -945,10 +952,17 @@
      ],
      "id": "MID-GEM-16",
      "title": "Midas: the full 2026 and 2027 federal and California rate tables, not just the headline limits",
-     "due": "2026-12-28"
+     "due": "2026-12-28",
+     "suspended": {
+      "on": "2026-12-12",
+      "was": "now",
+      "class": "Low-value or redundant",
+      "why": "research without a demonstrated purpose (0% under the directive)",
+      "by": "owner directive 2026-12-12 (docs/strategy/DESIGN-FIRST.md): suspended, not deleted; any delivery already made still counts"
+     }
     },
     {
-     "state": "now",
+     "state": "suspended",
      "added": "2026-12-07",
      "id": "MID-GEM-17",
      "title": "Midas: 12 more rows for the library's rules tab: Regulation Z on promotional and deferred-interest balances, late fees and penalty rates, from the regulation text",
@@ -1019,10 +1033,17 @@
       "a file saved anywhere but the folder named here, or under another name",
       "a guess written as a fact (write 'not stated' and name the page you checked)",
       "a rule paraphrased from a bank's or a blog's page instead of the regulation"
-     ]
+     ],
+     "suspended": {
+      "on": "2026-12-12",
+      "was": "now",
+      "class": "Low-value or redundant",
+      "why": "research without a demonstrated purpose (0% under the directive)",
+      "by": "owner directive 2026-12-12 (docs/strategy/DESIGN-FIRST.md): suspended, not deleted; any delivery already made still counts"
+     }
     },
     {
-     "state": "now",
+     "state": "suspended",
      "added": "2026-12-07",
      "id": "MID-GEM-18",
      "title": "Midas: the newest card agreement on file for each of the 25 issuers in the library, from the CFPB's agreement database",
@@ -1097,7 +1118,14 @@
       "arithmetic that does not add up when Claude redoes it",
       "a file saved anywhere but the folder named here, or under another name",
       "a guess written as a fact (write 'not stated' and name the page you checked)"
-     ]
+     ],
+     "suspended": {
+      "on": "2026-12-12",
+      "was": "now",
+      "class": "Low-value or redundant",
+      "why": "research without a demonstrated purpose (0% under the directive)",
+      "by": "owner directive 2026-12-12 (docs/strategy/DESIGN-FIRST.md): suspended, not deleted; any delivery already made still counts"
+     }
     }
    ]
   },
@@ -1675,7 +1703,7 @@
     {
      "id": "MID-GPT-03",
      "title": "Midas Ledger: phone walk-through, 10 findings with exact steps",
-     "state": "now",
+     "state": "suspended",
      "added": "2026-12-11",
      "due": "2026-12-18",
      "why": "The evolution commission: 'My phone is a primary device. A sophisticated desktop experience that is frustrating on mobile is incomplete.' Joseph, 11 Dec 2026: ChatGPT is live, full effort.",
@@ -1751,7 +1779,14 @@
       "taste, wording or desktop-only findings",
       "real personal data or any real figure",
       "files saved anywhere but the folder named here"
-     ]
+     ],
+     "suspended": {
+      "on": "2026-12-12",
+      "was": "now",
+      "class": "Premature",
+      "why": "redo on the redesigned flagship",
+      "by": "owner directive 2026-12-12 (docs/strategy/DESIGN-FIRST.md): suspended, not deleted; any delivery already made still counts"
+     }
     }
    ]
   },
